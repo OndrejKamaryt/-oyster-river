@@ -557,7 +557,7 @@ body.home .home-footer > div:first-child { color: var(--c-champagne); letter-spa
   align-items: center;
   gap: 2.5rem;
 }
-@media (min-width: 1024px) { .topbar__nav { display: flex; } }
+@media (min-width: 1280px) { .topbar__nav { display: flex; } }
 
 .topbar__link {
   font-family: var(--f-body);
@@ -585,7 +585,7 @@ body.home .home-footer > div:first-child { color: var(--c-champagne); letter-spa
 .topbar__link.is-active { color: var(--t-display); }
 
 .topbar__cta { display: none; }
-@media (min-width: 1024px) { .topbar__cta { display: inline-flex; } }
+@media (min-width: 1280px) { .topbar__cta { display: inline-flex; } }
 
 .topbar__burger {
   display: inline-flex;
@@ -602,7 +602,19 @@ body.home .home-footer > div:first-child { color: var(--c-champagne); letter-spa
   transition: background .35s;
 }
 .topbar__burger:hover span { background: var(--t-display); }
-@media (min-width: 1024px) { .topbar__burger { display: none; } }
+@media (min-width: 1280px) { .topbar__burger { display: none; } }
+
+/* The full menu used to appear from 1024px, but it only fits from ~1180px in
+   English and ~1366px in Czech: below that the logo was squeezed and the
+   labels and CTA broke onto two lines on every page. The burger now covers
+   everything under 1280px, 1280-1439 sets the menu a touch tighter (the
+   Czech labels are the long ones), and nothing in the bar may wrap or shrink. */
+.topbar__brand { flex-shrink: 0; }
+.topbar__link, .topbar__cta { white-space: nowrap; }
+@media (min-width: 1280px) and (max-width: 1439px) {
+  .topbar__nav { gap: 1.6rem; }
+  .topbar__link { letter-spacing: 0.3em; }
+}
 
 /* Right-side topbar cluster (language switch + CTA) */
 .topbar__actions { display: inline-flex; align-items: center; gap: 1.3rem; }
@@ -1700,4 +1712,80 @@ body.soon {
 @media (max-height: 560px) and (orientation: landscape) {
   .soon__cta { margin-bottom: 1.1rem; }
   .soon__cta .btn { padding: 0.75rem 1.9rem; font-size: 9px; }
+}
+
+/* ===== Gift vouchers (/voucher, /cz/voucher) =====
+   A quiet stop between the brand and the Qasima voucher shop. Built on the
+   split hero, but the copy comes first in the markup: on phones the order is
+   heading -> lede -> CTA -> photo, and on desktop the copy sits on the left. */
+.page-hero--voucher::after { display: none; } /* the strip below draws the hairline */
+@media (min-width: 900px) {
+  .page-hero--voucher .page-hero__split {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  }
+}
+/* a sentence, not the one-word titles the hero was sized for */
+.page-hero--voucher .page-hero__title {
+  font-size: clamp(2.5rem, 4.3vw, 3.9rem);
+  line-height: 1.08;
+}
+.page-hero--voucher .page-hero__image picture { display: block; height: 100%; }
+.page-hero--voucher .page-hero__image img { object-position: 50% 45%; }
+
+.voucher-gift .h-eyebrow { margin-bottom: 1.4rem; }
+.voucher-gift h2 {
+  max-width: 26ch;
+  margin: 0 auto 1.2rem;
+  line-height: 1.2;
+}
+.voucher-gift__note {
+  max-width: 48ch;
+  margin: 0 auto 2.4rem;
+}
+
+/* The purchase CTAs keep the site's button, framed in the champagne accent
+   (as on the homepage voucher button) so they read clearly against the navy. */
+.page-voucher .page-hero__cta .btn,
+.voucher-gift .btn {
+  color: var(--t-display);
+  border-color: var(--line-champagne);
+}
+.page-voucher .page-hero__cta .btn:hover,
+.voucher-gift .btn:hover { border-color: var(--c-champagne); }
+
+@media (max-width: 767px) {
+  .page-voucher .page-hero__cta .btn,
+  .voucher-gift .btn { width: 100%; }
+}
+
+/* Homepage: gift vouchers sit bottom right beside the social links, as a
+   hairline button. The constellation itself is left alone. */
+body.home .home-footer a.home-footer__voucher {
+  display: inline-block;
+  color: var(--c-champagne);
+  border: 1px solid var(--line-champagne);
+  /* letter-spacing leaves a trailing gap after the last letter */
+  padding: 0.75em 1.04em 0.75em 1.4em;
+  margin: 0 1.3rem 0 0;
+}
+body.home .home-footer a.home-footer__voucher:hover {
+  color: var(--t-display);
+  border-color: var(--c-champagne);
+}
+/* The bar used to sit flush on the bottom edge, which the button's frame
+   cannot. Short landscape phones keep their own safe-area padding. */
+@media (min-width: 769px) and (min-height: 621px) {
+  body.home .home-footer { padding-bottom: 1.1rem; }
+}
+/* Phones stack the bar: the button gets its own centred line above
+   Instagram · Facebook instead of wrapping off-centre. */
+@media (max-width: 768px) {
+  body.home .home-footer a.home-footer__voucher { display: table; margin: 0 auto 0.7rem; }
+}
+
+/* The site has no global focus style; make it visible on the voucher links */
+.page-voucher [data-voucher-cta]:focus-visible,
+body.home .home-footer a.home-footer__voucher:focus-visible {
+  outline: 1px solid var(--c-champagne);
+  outline-offset: 4px;
 }

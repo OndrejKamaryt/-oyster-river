@@ -129,4 +129,20 @@
     <lastmod>2026-08-11</lastmod>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://oysters.cz/voucher</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oysters.cz/voucher"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://oysters.cz/cz/voucher"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oysters.cz/voucher"/>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://oysters.cz/cz/voucher</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oysters.cz/voucher"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://oysters.cz/cz/voucher"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oysters.cz/voucher"/>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+  </url>
 </urlset>

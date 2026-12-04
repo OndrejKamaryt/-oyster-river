@@ -17,6 +17,17 @@
   to = "/"
   status = 301
 
+# Gift vouchers live at /voucher; the plural reaches the same page
+[[redirects]]
+  from = "/vouchers"
+  to = "/voucher"
+  status = 301
+
+[[redirects]]
+  from = "/cz/vouchers"
+  to = "/cz/voucher"
+  status = 301
+
 [[headers]]
   for = "/*"
   [headers.values]
