@@ -23,7 +23,7 @@ _item_fields: &item_fields
   - { label: 'Name (EN)', name: en_name, widget: string }
   - { label: 'Popis / ingredience (CZ)', name: cs_desc, widget: string, required: false }
   - { label: 'Description / ingredients (EN)', name: en_desc, widget: string, required: false }
-  - { label: 'Cena (jen číslo, např. 225 nebo 1 050; degustace nechte prázdné)', name: price, widget: string, required: false }
+  - { label: 'Cena (jen číslo, např. 225 nebo 1 050; u degustace a jídel z obědového menu nechte prázdné)', name: price, widget: string, required: false }
 
 collections:
   - name: menu
@@ -33,13 +33,18 @@ collections:
         label: 'Jídlo - menu'
         file: 'content/menu-food.json'
         format: json
-        description: 'Ceny píšete jen číslem → zobrazí se jako „225 CZK“ (EN) a „225 Kč“ (CZ). Degustační menu ceny nemá - pole nechte prázdné.'
+        description: 'Ceny píšete jen číslem → zobrazí se jako „225 CZK“ (EN) a „225 Kč“ (CZ). Degustační menu ceny nemá - pole nechte prázdné. U obědového menu mají cenu jen ústřice a řádky 2chodové a 3chodové menu, jednotlivá jídla cenu nemají.'
         fields:
           - { label: 'Ústřice (à la carte)', name: oysters, widget: list, label_singular: 'ústřice', summary: '{{fields.cs_name}} - {{fields.price}}', fields: *item_fields }
           - { label: 'Malá jídla', name: small, widget: list, label_singular: 'malé jídlo', summary: '{{fields.cs_name}} - {{fields.price}}', fields: *item_fields }
           - { label: 'Velká jídla', name: main, widget: list, label_singular: 'velké jídlo', summary: '{{fields.cs_name}} - {{fields.price}}', fields: *item_fields }
           - { label: 'Dezerty', name: desserts, widget: list, label_singular: 'dezert', summary: '{{fields.cs_name}} - {{fields.price}}', fields: *item_fields }
           - { label: 'Degustační menu', name: tasting, widget: list, label_singular: 'chod', summary: '{{fields.cs_name}}', fields: *item_fields }
+          - { label: 'Obědové menu - ústřice', name: lunch_oysters, widget: list, label_singular: 'ústřice', summary: '{{fields.cs_name}} - {{fields.price}}', fields: *item_fields }
+          - { label: 'Obědové menu - malá jídla', name: lunch_small, widget: list, label_singular: 'malé jídlo', summary: '{{fields.cs_name}}', fields: *item_fields }
+          - { label: 'Obědové menu - velká jídla', name: lunch_main, widget: list, label_singular: 'velké jídlo', summary: '{{fields.cs_name}}', fields: *item_fields }
+          - { label: 'Obědové menu - dezerty', name: lunch_desserts, widget: list, label_singular: 'dezert', summary: '{{fields.cs_name}}', fields: *item_fields }
+          - { label: 'Obědové menu - ceny (2 a 3 chody)', name: lunch_sets, widget: list, label_singular: 'menu', summary: '{{fields.cs_name}} - {{fields.price}}', fields: *item_fields }
           - { label: 'Bar - ústřice', name: bar_oysters, widget: list, label_singular: 'ústřice', summary: '{{fields.cs_name}} - {{fields.price}}', fields: *item_fields }
           - { label: 'Bar - jídla', name: bar_dishes, widget: list, label_singular: 'jídlo', summary: '{{fields.cs_name}} - {{fields.price}}', fields: *item_fields }
 

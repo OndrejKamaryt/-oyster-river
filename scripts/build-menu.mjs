@@ -21,6 +21,9 @@ const drinkData = JSON.parse(read('content/menu-drink.json'));
 const FOOD_SECTIONS = {
   oysters: { id: 'oysters' }, small: { id: 'small' }, main: { id: 'main' }, desserts: { id: 'desserts' },
   tasting: { id: 'tasting' }, bar_oysters: { marker: 'bar_oysters' }, bar_dishes: { marker: 'bar_dishes' },
+  lunch_oysters: { marker: 'lunch_oysters' }, lunch_small: { marker: 'lunch_small' },
+  lunch_main: { marker: 'lunch_main' }, lunch_desserts: { marker: 'lunch_desserts' },
+  lunch_sets: { marker: 'lunch_sets' },
 };
 const DRINK_SECTIONS = {
   wine_white: { marker: 'wine_white' }, wine_red: { marker: 'wine_red' }, champagne: { id: 'champagne' },

@@ -28,7 +28,7 @@
 <body>
 
 <header class="topbar">
-  <a href="/cz/home" class="topbar__brand" aria-label="River &amp; Oyster - domů"><img src="/images/logo-symbols.png" alt="River &amp; Oyster" class="brand-logo"></a>
+  <a href="/cz/" class="topbar__brand" aria-label="River &amp; Oyster - domů"><img src="/images/logo-symbols.png" alt="River &amp; Oyster" class="brand-logo"></a>
   <nav class="topbar__nav" aria-label="Hlavní navigace">
     <a class="topbar__link" href="/cz/book">Rezervace</a>
     <a class="topbar__link is-active" href="/cz/food">Jídlo</a>
@@ -79,6 +79,7 @@
       <a class="subnav__link" href="#main">Velká jídla</a>
       <a class="subnav__link" href="#desserts">Dezerty</a>
       <a class="subnav__link" href="#tasting">Degustační menu</a>
+      <a class="subnav__link" href="#lunch">Obědové menu</a>
       <a class="subnav__link" href="#bar">Barové menu</a>
     </div>
   </nav>
@@ -89,7 +90,7 @@
       <article class="block reveal" data-section id="service">
         <div class="two-col">
           <div class="block__body">
-            <p>K obědu podáváme kratší sezónní lunch menu. Večer se à la carte a degustační menu řídí sezónou a denními dodávkami; tým vám poradí s alergiemi, dietami i párováním.</p>
+            <p>K obědu podáváme kratší sezónní <a href="#lunch">lunch menu</a>. Večer se à la carte a degustační menu řídí sezónou a denními dodávkami; tým vám poradí s alergiemi, dietami i párováním.</p>
           </div>
           <aside class="callout">
             <p class="callout__label">Servis</p>
@@ -165,13 +166,60 @@
           <aside class="callout">
             <p class="callout__label">Degustační menu šéfkuchaře</p>
             <p class="callout__title">2 499 Kč</p>
-            <p>Menu podáváme pro celý stůl. Vinné párování nebo nealkoholický doprovod na vyžádání. O alergiích nám prosím řekněte předem.</p>
+            <ul class="menu-list">
+              <li><span class="item">Vinné párování</span><span class="price">1 750 Kč</span></li>
+              <li><span class="item">Nealko párování</span><span class="price">1 150 Kč</span></li>
+            </ul>
+            <p style="margin-top:1.2rem;">Menu podáváme pro celý stůl. O alergiích nám prosím řekněte předem.</p>
+          </aside>
+        </div>
+      </article>
+
+      <article class="block reveal" id="lunch" data-section>
+        <div class="block__head"><span class="block__no">06</span><h2>Obědové menu</h2></div>
+        <p class="block__body" style="margin-bottom:1.5rem;">Podáváme od úterý do pátku 12:00–15:00 jako dvou- nebo tříchodové menu. Ústřice se objednávají zvlášť.</p>
+        <div class="two-col">
+          <div>
+            <h3 style="font-family:var(--f-display); font-size:1.3rem; color:var(--c-white); margin-bottom:0.8rem;">Ústřice</h3>
+            <ul class="menu-list"><!--m:lunch_oysters-->
+              <li><span class="item">Gillardeau <small>citron · zest vinaigrette</small></span><span class="price">225 Kč</span></li>
+              <li><span class="item">Josephine <small>citron · zest vinaigrette</small></span><span class="price">195 Kč</span></li>
+              <li><span class="item">Chef Oyster <small>grilovaná ústřice · jablko · okurka · libeček · máta</small></span><span class="price">265 Kč</span></li>
+            <!--/m:lunch_oysters--></ul>
+            <h3 style="font-family:var(--f-display); font-size:1.3rem; color:var(--c-white); margin:2.4rem 0 0.8rem;">Malá jídla</h3>
+            <ul class="menu-list"><!--m:lunch_small-->
+              <li><span class="item">Langoš <small>uzená rybí bříška · estragon · medvědí česnek z léta</small></span></li>
+              <li><span class="item">Bramborová polévka na kyselo <small>sušený žloutek · kopr · kmínový olej</small></span></li>
+            <!--/m:lunch_small--></ul>
+          </div>
+          <div>
+            <h3 style="font-family:var(--f-display); font-size:1.3rem; color:var(--c-white); margin-bottom:0.8rem;">Velká jídla</h3>
+            <ul class="menu-list"><!--m:lunch_main-->
+              <li><span class="item">Grilované houby <small>topinambur · bazalka · granola · kyselé cibulky</small></span></li>
+              <li><span class="item">Pstruh Kyjev <small>mladé brambory pečené na soli · fenyklový salát · kopr</small></span></li>
+              <li><span class="item">Grilované kachní stehno <small>ragú z kapusty · kachní srdce · grilovaná brokolice · uzené mandle</small></span></li>
+            <!--/m:lunch_main--></ul>
+            <h3 style="font-family:var(--f-display); font-size:1.3rem; color:var(--c-white); margin:2.4rem 0 0.8rem;">Dezerty</h3>
+            <ul class="menu-list"><!--m:lunch_desserts-->
+              <li><span class="item">Pečená jablka <small>miso karamel · vanilková zmrzlina · mandle</small></span></li>
+              <li><span class="item">Grilovaná wafle <small>modrý sýr · bezový med · nakládaný bez</small></span></li>
+            <!--/m:lunch_desserts--></ul>
+          </div>
+        </div>
+        <div class="mt-3">
+          <aside class="callout">
+            <p class="callout__label">Obědové menu · Út – pá</p>
+            <ul class="menu-list"><!--m:lunch_sets-->
+              <li><span class="item">2chodové menu</span><span class="price">699 Kč</span></li>
+              <li><span class="item">3chodové menu</span><span class="price">799 Kč</span></li>
+            <!--/m:lunch_sets--></ul>
+            <p style="margin-top:1.2rem;">Naše menu obsahuje alergeny. Máte-li potravinovou alergii nebo intoleranci, informujte prosím obsluhu při objednávce. Všechny ceny jsou včetně DPH.</p>
           </aside>
         </div>
       </article>
 
       <article class="block reveal" id="bar" data-section>
-        <div class="block__head"><span class="block__no">06</span><h2>Barové menu</h2></div>
+        <div class="block__head"><span class="block__no">07</span><h2>Barové menu</h2></div>
         <p class="block__body" style="margin-bottom:1.5rem;">Krátké barové menu, které dokaže večer otevřít, uzavřít, nebo jej provázet.</p>
         <div class="two-col">
           <div>
@@ -229,7 +277,7 @@
   <div class="wrap">
     <div class="site-footer__grid">
       <div>
-        <a href="/cz/home" class="site-footer__brand" aria-label="River &amp; Oyster - domů"><img src="/images/logo-symbols.png" alt="River &amp; Oyster" class="brand-logo"></a>
+        <a href="/cz/" class="site-footer__brand" aria-label="River &amp; Oyster - domů"><img src="/images/logo-symbols.png" alt="River &amp; Oyster" class="brand-logo"></a>
         <p style="font-size:13px; color:var(--c-silver); margin-top:0.8rem;">Moderní restaurace pro ústřice, sladkovodní ryby, šampaňské<br>a sezónní kuchyni v pražském Starém Městě.</p>
         <div class="site-footer__social" style="margin-top:1.4rem;">
           <a href="https://www.instagram.com/zdeneksoysterbar/" target="_blank" rel="noopener" aria-label="Instagram"><img src="/instagram.svg" alt=""></a>

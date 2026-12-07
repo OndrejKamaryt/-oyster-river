@@ -177,6 +177,100 @@
       "price": ""
     }
   ],
+  "lunch_oysters": [
+    {
+      "cs_name": "Gillardeau",
+      "en_name": "Gillardeau oyster",
+      "cs_desc": "citron · zest vinaigrette",
+      "en_desc": "lemon · zest vinaigrette",
+      "price": "225"
+    },
+    {
+      "cs_name": "Josephine",
+      "en_name": "Josephine oyster",
+      "cs_desc": "citron · zest vinaigrette",
+      "en_desc": "lemon · zest vinaigrette",
+      "price": "195"
+    },
+    {
+      "cs_name": "Chef Oyster",
+      "en_name": "Chef Oyster",
+      "cs_desc": "grilovaná ústřice · jablko · okurka · libeček · máta",
+      "en_desc": "grilled oyster · apple · cucumber · lovage · mint",
+      "price": "265"
+    }
+  ],
+  "lunch_small": [
+    {
+      "cs_name": "Langoš",
+      "en_name": "Langoš",
+      "cs_desc": "uzená rybí bříška · estragon · medvědí česnek z léta",
+      "en_desc": "smoked fish bellies · tarragon · wild garlic from the summer",
+      "price": ""
+    },
+    {
+      "cs_name": "Bramborová polévka na kyselo",
+      "en_name": "Sour potato soup",
+      "cs_desc": "sušený žloutek · kopr · kmínový olej",
+      "en_desc": "dried egg yolk · dill · caraway oil",
+      "price": ""
+    }
+  ],
+  "lunch_main": [
+    {
+      "cs_name": "Grilované houby",
+      "en_name": "Grilled mushrooms",
+      "cs_desc": "topinambur · bazalka · granola · kyselé cibulky",
+      "en_desc": "Jerusalem artichoke · basil · granola · pickled baby onions",
+      "price": ""
+    },
+    {
+      "cs_name": "Pstruh Kyjev",
+      "en_name": "Trout Kyiv",
+      "cs_desc": "mladé brambory pečené na soli · fenyklový salát · kopr",
+      "en_desc": "salt-baked new potatoes · fennel salad · dill",
+      "price": ""
+    },
+    {
+      "cs_name": "Grilované kachní stehno",
+      "en_name": "Grilled duck leg",
+      "cs_desc": "ragú z kapusty · kachní srdce · grilovaná brokolice · uzené mandle",
+      "en_desc": "savoy cabbage ragout · duck hearts · grilled broccoli · smoked almonds",
+      "price": ""
+    }
+  ],
+  "lunch_desserts": [
+    {
+      "cs_name": "Pečená jablka",
+      "en_name": "Baked apples",
+      "cs_desc": "miso karamel · vanilková zmrzlina · mandle",
+      "en_desc": "miso caramel · vanilla ice cream · almonds",
+      "price": ""
+    },
+    {
+      "cs_name": "Grilovaná wafle",
+      "en_name": "Grilled waffle",
+      "cs_desc": "modrý sýr · bezový med · nakládaný bez",
+      "en_desc": "blue cheese · elderflower honey · pickled elderberries",
+      "price": ""
+    }
+  ],
+  "lunch_sets": [
+    {
+      "cs_name": "2chodové menu",
+      "en_name": "Two-course menu",
+      "cs_desc": "",
+      "en_desc": "",
+      "price": "699"
+    },
+    {
+      "cs_name": "3chodové menu",
+      "en_name": "Three-course menu",
+      "cs_desc": "",
+      "en_desc": "",
+      "price": "799"
+    }
+  ],
   "bar_oysters": [
     {
       "cs_name": "Gillardeau",
