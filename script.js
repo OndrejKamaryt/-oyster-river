@@ -61,6 +61,86 @@
   }
 
   /* ============================================================
+     COOKIES + GOOGLE TAG MANAGER — runs on every page
+     Must stay ABOVE the homepage branch, which returns early.
+     Basic Consent Mode v2: nothing is requested from Google until
+     the visitor accepts. GA4 itself is configured inside GTM.
+     ============================================================ */
+  var GTM_ID = 'GTM-MCLRPDJ4';
+  var GA4_ID = 'G-ZG6V5CYPCS';
+  var COOKIE_KEY = 'or_cookies_choice';
+  var gtmLoaded = false;
+
+  function gtag() { window.dataLayer.push(arguments); }
+
+  // the site runs no advertising, so the three ad signals never get granted
+  function consent(command, analytics) {
+    gtag('consent', command, {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: analytics
+    });
+  }
+
+  function allowAnalytics() {
+    window['ga-disable-' + GA4_ID] = false;
+    if (gtmLoaded) { consent('update', 'granted'); return; }
+    gtmLoaded = true;
+    window.dataLayer = window.dataLayer || [];
+    // consent has to sit in the dataLayer before GTM starts
+    consent('default', 'denied');
+    consent('update', 'granted');
+    window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + GTM_ID;
+    document.head.appendChild(s);
+  }
+
+  function withdrawAnalytics() {
+    // GTM cannot be unloaded from an open page: silence GA4 first, then
+    // withdraw consent. The next page load does not fetch GTM at all.
+    window['ga-disable-' + GA4_ID] = true;
+    if (gtmLoaded) consent('update', 'denied');
+
+    var host = window.location.hostname.split('.');
+    var scopes = [''];
+    for (var i = 0; i < host.length - 1; i++) scopes.push('; domain=.' + host.slice(i).join('.'));
+    document.cookie.split(';').forEach(function (c) {
+      var name = c.split('=')[0].trim();
+      if (name !== '_ga' && name.indexOf('_ga_') !== 0) return;
+      scopes.forEach(function (d) { document.cookie = name + '=; Max-Age=0; path=/' + d; });
+    });
+  }
+
+  var cookies = document.getElementById('cookies');
+  var cookiesAccept = document.getElementById('cookiesAccept');
+  var cookiesDecline = document.getElementById('cookiesDecline');
+  var cookiesChoice = null;
+  try { cookiesChoice = localStorage.getItem(COOKIE_KEY); } catch (e) {}
+
+  if (cookiesChoice === 'accepted') allowAnalytics();
+  if (cookies && !cookiesChoice) {
+    setTimeout(function () { cookies.classList.add('is-visible'); }, 600);
+  }
+  function setCookieChoice(v) {
+    try { localStorage.setItem(COOKIE_KEY, v); } catch (e) {}
+    if (cookies) cookies.classList.remove('is-visible');
+    if (v === 'accepted') allowAnalytics(); else withdrawAnalytics();
+  }
+  if (cookiesAccept) cookiesAccept.addEventListener('click', function () { setCookieChoice('accepted'); });
+  if (cookiesDecline) cookiesDecline.addEventListener('click', function () { setCookieChoice('declined'); });
+
+  // footer "Cookies" link brings the banner back so the choice can be changed
+  Array.prototype.forEach.call(document.querySelectorAll('[data-cookies]'), function (el) {
+    el.addEventListener('click', function (e) {
+      e.preventDefault();
+      if (cookies) cookies.classList.add('is-visible');
+    });
+  });
+
+  /* ============================================================
      HOMEPAGE — Pleiades constellation (no intro, instant entry)
      ============================================================ */
   if (document.body.classList.contains('home')) {
@@ -156,18 +236,4 @@
     }, { rootMargin: '-40% 0px -50% 0px' });
     sections.forEach(function (s) { subObs.observe(s); });
   }
-
-  // — Cookies banner —
-  var cookies = document.getElementById('cookies');
-  var cookiesAccept = document.getElementById('cookiesAccept');
-  var cookiesDecline = document.getElementById('cookiesDecline');
-  if (cookies && !localStorage.getItem('or_cookies_choice')) {
-    setTimeout(function () { cookies.classList.add('is-visible'); }, 600);
-  }
-  function setCookieChoice(v) {
-    try { localStorage.setItem('or_cookies_choice', v); } catch (e) {}
-    if (cookies) cookies.classList.remove('is-visible');
-  }
-  if (cookiesAccept) cookiesAccept.addEventListener('click', function () { setCookieChoice('accepted'); });
-  if (cookiesDecline) cookiesDecline.addEventListener('click', function () { setCookieChoice('declined'); });
 })();
