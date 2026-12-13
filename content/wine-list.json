@@ -1,0 +1,937 @@
+{
+  "sections": [
+    {
+      "id": "by-the-glass",
+      "en_title": "Wine by the Glass",
+      "cs_title": "Rozlévaná vína",
+      "en_nav": "By the glass",
+      "cs_nav": "Rozlévaná",
+      "parts": [
+        {
+          "en_name": "Coravin",
+          "cs_name": "Coravin",
+          "en_text": "For today’s special recommendations, please consult our sommelier. The Coravin wine preservation system allows you to pour wine without removing the cork, ensuring every glass tastes as fresh as the first.",
+          "cs_text": "Pro dnešní speciální doporučení se prosím obraťte na našeho someliéra. Systém na uchovávání vína Coravin umožňuje nalévat víno, aniž by bylo nutné odstranit korkovou zátku. Díky tomu zůstává každá sklenice stejně čerstvá, jako by byla nalita z právě otevřené lahve.",
+          "groups": []
+        },
+        {
+          "en_name": "Champagne, White & Red",
+          "cs_name": "Šampaňské, bílé a červené",
+          "groups": [
+            {
+              "en_region": "Classic Champagne 100 ml",
+              "cs_region": "Klasické šampaňské 100 ml",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "MV", "name": "Louis Roederer Collection 246", "price": 550 },
+                { "vintage": "NV", "name": "Laurent-Perrier Cuvée Rosé", "price": 650 },
+                { "vintage": "NV", "name": "Doyard Vendémiaire Blanc de Blancs Premier Cru", "price": 490 }
+              ]
+            },
+            {
+              "en_region": "White Wine 125 ml",
+              "cs_region": "Bílé víno 125 ml",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "", "name": "Sommelier’s Selection White Wines", "cs_name": "Výběr someliéra – bílá vína", "price": 350 }
+              ]
+            },
+            {
+              "en_region": "Red Wine 150 ml",
+              "cs_region": "Červené víno 150 ml",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "", "name": "Sommelier’s Selection Red Wines", "cs_name": "Výběr someliéra – červená vína", "price": 490 }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "champagne",
+      "en_title": "Champagne",
+      "cs_title": "Champagne",
+      "en_nav": "Champagne",
+      "cs_nav": "Champagne",
+      "parts": [
+        {
+          "en_name": "France",
+          "cs_name": "Francie",
+          "groups": [
+            {
+              "en_region": "Classic Champagne",
+              "cs_region": "Klasické šampaňské",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "NV", "name": "André Clouet Grande Réserve", "price": 3250 },
+                { "vintage": "MV", "name": "Louis Roederer Collection 246", "price": 3450 },
+                { "vintage": "NV", "name": "Taittinger Brut Réserve", "price": 3450 },
+                { "vintage": "NV", "name": "Taittinger Nocturne Sec", "price": 3450 },
+                { "vintage": "2018", "name": "Taittinger Brut Millésimé", "price": 3900 },
+                { "vintage": "NV", "name": "Pascal Doquet Arpège", "price": 3900 },
+                { "vintage": "NV", "name": "Taittinger Les Folies de la Marquetterie", "price": 3950 },
+                { "vintage": "NV", "name": "Taittinger Nocturne Rosé", "price": 3950 },
+                { "vintage": "NV", "name": "Taittinger Prestige Rosé", "price": 3950 },
+                { "vintage": "NV", "name": "Taittinger Prélude Grands Crus", "price": 3950 },
+                { "vintage": "NV", "name": "Jacquesson Cuvée No. 743", "price": 4500 },
+                { "vintage": "NV", "name": "Laurent-Perrier Cuvée Rosé", "price": 4500 },
+                { "vintage": "NV", "name": "Marguet Shaman", "price": 4900 },
+                { "vintage": "NV", "name": "Ruinart Rosé", "price": 5500 },
+                { "vintage": "NV", "name": "Emmanuel Brochet Le Mont Benoît Premier Cru", "price": 5900 },
+                { "vintage": "2015", "name": "Bollinger La Grande Année", "price": 6550 },
+                { "vintage": "NV", "name": "Emmanuel Brochet Rosé de Saignée", "price": 6900 },
+                { "vintage": "2017", "name": "Emmanuel Brochet Les Hautes Vignes", "price": 8900 },
+                { "vintage": "1996", "name": "Veuve Clicquot Rosé 1.5 l", "price": 37000 },
+                { "vintage": "1990", "name": "Veuve Clicquot 1.5 l", "price": 39000 },
+                { "vintage": "1989", "name": "Veuve Clicquot Rosé 1.5 l", "price": 59000 }
+              ]
+            },
+            {
+              "en_region": "Blanc de Blancs",
+              "cs_region": "Blanc de Blancs",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "NV", "name": "Doyard Vendémiaire Blanc de Blancs Brut Premier Cru", "price": 3500 },
+                { "vintage": "NV", "name": "Ruinart Blanc de Blancs", "price": 5500 }
+              ]
+            },
+            {
+              "en_region": "Blanc de Noirs",
+              "cs_region": "Blanc de Noirs",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "NV", "name": "Jérôme Blin Les Ports", "price": 4500 }
+              ]
+            },
+            {
+              "en_region": "Prestige Cuvée",
+              "cs_region": "Prestige Cuvée",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "2014", "name": "Rare Champagne Rosé", "price": 6950 },
+                { "vintage": "2015", "name": "Taittinger Comtes de Champagne Blanc de Blancs", "price": 6950 },
+                { "vintage": "2013", "name": "Taittinger Comtes de Champagne Rosé", "price": 9450 },
+                { "vintage": "2012", "name": "Rare Champagne", "price": 9950 },
+                { "vintage": "2015", "name": "Louis Roederer Cristal", "price": 10500 },
+                { "vintage": "2018", "name": "Veuve Clicquot La Grande Dame", "price": 12000 },
+                { "vintage": "2018", "name": "Dom Pérignon", "price": 12500 },
+                { "vintage": "MV", "name": "Krug Grande Cuvée", "price": 12500 },
+                { "vintage": "2018", "name": "Veuve Clicquot La Grande Dame Rosé", "price": 16500 },
+                { "vintage": "2013", "name": "Dom Ruinart Blanc de Blancs", "price": 19500 },
+                { "vintage": "2009", "name": "Dom Ruinart Rosé", "price": 21500 },
+                { "vintage": "2010", "name": "Dom Pérignon Rosé", "price": 25500 },
+                { "vintage": "MV", "name": "Krug Rosé", "price": 25500 },
+                { "vintage": "2011", "name": "Krug Vintage", "price": 33000 },
+                { "vintage": "2009", "name": "Krug Clos du Mesnil", "price": 69000 }
+              ]
+            },
+            {
+              "en_region": "Ultra Prestige Champagne",
+              "cs_region": "Ultra Prestige Champagne",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "1997", "name": "Salon Le Mesnil Blanc de Blancs", "price": 34950 },
+                { "vintage": "1999", "name": "Salon Le Mesnil Blanc de Blancs", "price": 34950 }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "en_title": "White Wines",
+      "cs_title": "Bílá vína",
+      "en_nav": "White",
+      "cs_nav": "Bílá",
+      "parts": [
+        {
+          "en_name": "France",
+          "cs_name": "Francie",
+          "groups": [
+            {
+              "en_region": "Bourgogne",
+              "cs_region": "Bourgogne",
+              "en_appellation": "Chablis – Villages",
+              "cs_appellation": "Chablis – Villages",
+              "wines": [
+                { "vintage": "2022", "name": "Bessin Tremblay Chablis Vieilles Vignes", "price": 1790 },
+                { "vintage": "2023", "name": "Samuel Billaud Chablis", "price": 1950 }
+              ]
+            },
+            {
+              "en_region": "Bourgogne",
+              "cs_region": "Bourgogne",
+              "en_appellation": "Chablis – 1er Cru",
+              "cs_appellation": "Chablis – 1er Cru",
+              "wines": [
+                { "vintage": "2023", "name": "Louis Michel Chablis Butteaux 1er Cru", "price": 1990 }
+              ]
+            },
+            {
+              "en_region": "Bourgogne",
+              "cs_region": "Bourgogne",
+              "en_appellation": "Chablis – Grand Cru",
+              "cs_appellation": "Chablis – Grand Cru",
+              "wines": [
+                { "vintage": "2018", "name": "Louis Michel Chablis Les Clos Grand Cru", "price": 2900 },
+                { "vintage": "2023", "name": "Bessin Tremblay Chablis Valmur Grand Cru", "price": 3550 }
+              ]
+            },
+            {
+              "en_region": "Bourgogne",
+              "cs_region": "Bourgogne",
+              "en_appellation": "Côte d’Or – Bourgogne, Hautes-Côtes de Beaune, Hautes-Côtes de Nuits",
+              "cs_appellation": "Côte d’Or – Bourgogne, Hautes-Côtes de Beaune, Hautes-Côtes de Nuits",
+              "wines": [
+                { "vintage": "2022", "name": "Jean-Philippe Fichet Bourgogne Blanc Côte d’Or Vieilles Vignes", "price": 1850 },
+                { "vintage": "2023", "name": "Paul Pillot Bourgogne Chardonnay", "price": 2100 },
+                { "vintage": "2023", "name": "Pierre-Yves Colin-Morey Bourgogne Chardonnay", "price": 2950 },
+                { "vintage": "2020", "name": "Vincent Dancer Bourgogne Blanc", "price": 3250 }
+              ]
+            },
+            {
+              "en_region": "Bourgogne",
+              "cs_region": "Bourgogne",
+              "en_appellation": "Côte d’Or – Villages",
+              "cs_appellation": "Côte d’Or – Villages",
+              "wines": [
+                { "vintage": "2022", "name": "Jean-Philippe Fichet Auxey-Duresses", "price": 1850 },
+                { "vintage": "2019", "name": "Bruno Clair Pernand-Vergelesses", "price": 2350 },
+                { "vintage": "2024", "name": "Coffinet-Duvernay Chassagne-Montrachet Les Blanchots Dessous", "price": 3650 },
+                { "vintage": "2023", "name": "Jean-Philippe Fichet Meursault Meix sous le Château", "price": 3650 },
+                { "vintage": "2022", "name": "Morey-Coffinet Chassagne-Montrachet", "price": 3650 },
+                { "vintage": "2023", "name": "Buisson Charles Meursault Vieilles Vignes", "price": 4900 },
+                { "vintage": "2020", "name": "Vincent Dancer Chassagne-Montrachet", "price": 5500 },
+                { "vintage": "2023", "name": "Roulot Meursault", "price": 8500 }
+              ]
+            },
+            {
+              "en_region": "Bourgogne",
+              "cs_region": "Bourgogne",
+              "en_appellation": "Côte d’Or – 1er Cru",
+              "cs_appellation": "Côte d’Or – 1er Cru",
+              "wines": [
+                { "vintage": "2023", "name": "Paul Pillot Saint-Aubin 1er Cru Les Charmois", "price": 3690 },
+                { "vintage": "2017", "name": "Alain Chavy Puligny-Montrachet 1er Cru Les Pucelles", "price": 4250 },
+                { "vintage": "2024", "name": "Coffinet-Duvernay Chassagne-Montrachet 1er Cru Fairendes", "price": 4700 },
+                { "vintage": "2016", "name": "Pierre-Yves Colin-Morey Saint-Aubin 1er Cru Cuvée Marguerite", "price": 5950 },
+                { "vintage": "2023", "name": "Paul Pillot Chassagne-Montrachet 1er Cru Clos Saint-Jean", "price": 5950 },
+                { "vintage": "2017", "name": "Château de la Maltroye Chassagne-Montrachet 1er Cru Grandes Ruchottes", "price": 7200 },
+                { "vintage": "2020", "name": "Vincent Dancer Chassagne-Montrachet 1er Cru Morgeot", "price": 7500 }
+              ]
+            },
+            {
+              "en_region": "Bourgogne",
+              "cs_region": "Bourgogne",
+              "en_appellation": "Côte d’Or – Grand Cru",
+              "cs_appellation": "Côte d’Or – Grand Cru",
+              "wines": [
+                { "vintage": "2014", "name": "Antonin Guyon Corton-Charlemagne Grand Cru", "price": 6750 },
+                { "vintage": "2018", "name": "Jacques Carillon Bienvenues-Bâtard-Montrachet Grand Cru", "price": 21500 },
+                { "vintage": "2020", "name": "Vincent Dancer Chevalier-Montrachet Grand Cru", "price": 39000 }
+              ]
+            },
+            {
+              "en_region": "Bourgogne",
+              "cs_region": "Bourgogne",
+              "en_appellation": "Côte Chalonnaise, Mâconnais",
+              "cs_appellation": "Côte Chalonnaise, Mâconnais",
+              "wines": [
+                { "vintage": "2023", "name": "Claudie Jobard Montagny 1er Cru Madeleine Blanc", "price": 1950 },
+                { "vintage": "2020", "name": "Thibert Pouilly-Fuissé 1er Cru Les Vignes Blanches", "price": 2390 },
+                { "vintage": "2020", "name": "Hospices de Beaune Lucien Le Moine Pouilly-Fuissé 1.5 l", "price": 7500 }
+              ]
+            },
+            {
+              "en_region": "Rhône",
+              "cs_region": "Rhône",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "2021", "name": "Chapoutier Saint-Joseph Les Granits", "price": 2950 },
+                { "vintage": "2015", "name": "Ferraton Ermitage Le Reverdy", "price": 3200 },
+                { "vintage": "2020", "name": "Clos des Papes Châteauneuf-du-Pape", "price": 3200 },
+                { "vintage": "2018", "name": "Chapoutier Hermitage Chante-Alouette", "price": 3350 },
+                { "vintage": "2021", "name": "Chapoutier Ermitage de l’Orée", "price": 7900 }
+              ]
+            },
+            {
+              "en_region": "Loire",
+              "cs_region": "Loire",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "2022", "name": "Gérard Boulay Sancerre Chavignol", "price": 1690 },
+                { "vintage": "2025", "name": "Bouchot Pouilly-Fumé Terres Blanches", "price": 1790 },
+                { "vintage": "2019", "name": "Gérard Boulay Sancerre Monts Damnés", "price": 2200 },
+                { "vintage": "2023", "name": "J.P. et S. Agisson Pouilly-Fumé La Belle Endormie", "price": 2500 },
+                { "vintage": "2018", "name": "Gérard Boulay Sancerre Comtesse", "price": 2800 }
+              ]
+            },
+            {
+              "en_region": "Alsace",
+              "cs_region": "Alsace",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "2020", "name": "Zind-Humbrecht Pinot Gris Rotenberg", "price": 1890 },
+                { "vintage": "2018", "name": "Zind-Humbrecht Riesling Brand Grand Cru", "price": 2700 },
+                { "vintage": "2017", "name": "Weinbach Riesling Schlossberg Cuvée Sainte-Catherine Grand Cru", "price": 3190 },
+                { "vintage": "2017", "name": "Zind-Humbrecht Riesling Rangen de Thann Clos Saint-Urbain Grand Cru", "price": 3500 }
+              ]
+            }
+          ]
+        },
+        {
+          "en_name": "Italy",
+          "cs_name": "Itálie",
+          "groups": [
+            {
+              "en_region": "Alto Adige",
+              "cs_region": "Alto Adige",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "2024", "name": "Cantina Terlano Pinot Bianco", "price": 1490 },
+                { "vintage": "2018", "name": "Cantina Terlano Vorberg Pinot Bianco Riserva", "price": 1850 },
+                { "vintage": "2017", "name": "Cantina Terlano Nova Domus Terlaner Riserva", "price": 2250 },
+                { "vintage": "2019", "name": "Cantina Terlano Quarz Sauvignon Blanc", "price": 2950 },
+                { "vintage": "2008", "name": "Cantina Terlano Rarità Pinot Bianco", "price": 5800 },
+                { "vintage": "2009", "name": "Cantina Terlano Rarità Pinot Bianco", "price": 5800 },
+                { "vintage": "2015", "name": "Cantina Terlano Terlaner Primo Grande Cuvée", "price": 7900 },
+                { "vintage": "2017", "name": "Cantina Terlano Terlaner Primo Grande Cuvée", "price": 7900 }
+              ]
+            },
+            {
+              "en_region": "Piedmont",
+              "cs_region": "Piemont",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "2025", "name": "La Giustiniana Gavi di Gavi Montessora", "price": 1490 }
+              ]
+            }
+          ]
+        },
+        {
+          "en_name": "Austria",
+          "cs_name": "Rakousko",
+          "groups": [
+            {
+              "en_region": "Wachau",
+              "cs_region": "Wachau",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "2021", "name": "Franz Hirtzberger Riesling Steinterrassen Federspiel", "price": 1790 },
+                { "vintage": "2024", "name": "Franz Hirtzberger Grüner Veltliner Rotes Tor Federspiel", "price": 1790 },
+                { "vintage": "2016", "name": "Johann Donabaum Grüner Veltliner Limited Edition", "price": 2950 },
+                { "vintage": "2020", "name": "Franz Hirtzberger Riesling Singerriedel Smaragd", "price": 4600 }
+              ]
+            }
+          ]
+        },
+        {
+          "en_name": "Germany",
+          "cs_name": "Německo",
+          "groups": [
+            {
+              "en_region": "Mosel",
+              "cs_region": "Mosel",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "2016", "name": "Markus Molitor Riesling Zeltinger Sonnenuhr Fuder 6 Kabinett", "price": 1450 },
+                { "vintage": "2017", "name": "Markus Molitor Riesling Zeltinger Sonnenuhr Spätlese", "price": 1550 },
+                { "vintage": "2016", "name": "J.J. Prüm Riesling Wehlener Sonnenuhr Auslese", "price": 2450 },
+                { "vintage": "2017", "name": "Markus Molitor Riesling Zeltinger Sonnenuhr Auslese **", "price": 2850 },
+                { "vintage": "2016", "name": "Markus Molitor Riesling Zeltinger Sonnenuhr Auslese ***", "price": 3900 }
+              ]
+            },
+            {
+              "en_region": "Rheingau",
+              "cs_region": "Rheingau",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "2018", "name": "Eva Fricke Riesling Lorch Schlossberg", "price": 2500 },
+                { "vintage": "2020", "name": "Eva Fricke Riesling Lorch Krone", "price": 3900 }
+              ]
+            },
+            {
+              "en_region": "Nahe",
+              "cs_region": "Nahe",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "2020", "name": "Schäfer-Fröhlich Riesling Felsenberg GG", "price": 2500 },
+                { "vintage": "2017", "name": "Schäfer-Fröhlich Riesling Stromberg GG", "price": 2500 }
+              ]
+            }
+          ]
+        },
+        {
+          "en_name": "Spain",
+          "cs_name": "Španělsko",
+          "groups": [
+            {
+              "en_region": "Bierzo",
+              "cs_region": "Bierzo",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "2022", "name": "Raúl Pérez La del Vivo Godello Doña Blanca", "price": 1490 }
+              ]
+            },
+            {
+              "en_region": "Rías Baixas",
+              "cs_region": "Rías Baixas",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "2020", "name": "Do Ferreiro Albariño Cepas Vellas", "price": 1990 },
+                { "vintage": "2022", "name": "Raúl Pérez Sketch Albariño", "price": 3290 }
+              ]
+            }
+          ]
+        },
+        {
+          "en_name": "Argentina",
+          "cs_name": "Argentina",
+          "groups": [
+            {
+              "en_region": "Mendoza",
+              "cs_region": "Mendoza",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "2022", "name": "Michelini i Mufatto Convicciones Chardonnay", "price": 3890 }
+              ]
+            },
+            {
+              "en_region": "Patagonia",
+              "cs_region": "Patagonie",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "2022", "name": "Bodegas Chacra Chardonnay", "price": 4300 }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "en_title": "Red Wines",
+      "cs_title": "Červená vína",
+      "en_nav": "Red",
+      "cs_nav": "Červená",
+      "parts": [
+        {
+          "en_name": "France",
+          "cs_name": "Francie",
+          "groups": [
+            {
+              "en_region": "Bordeaux",
+              "cs_region": "Bordeaux",
+              "en_appellation": "Pauillac",
+              "cs_appellation": "Pauillac",
+              "wines": [
+                { "vintage": "2014", "name": "Château Lynch-Bages", "price": 4900 },
+                { "vintage": "2018", "name": "Château Mouton Rothschild", "price": 22500 }
+              ]
+            },
+            {
+              "en_region": "Bordeaux",
+              "cs_region": "Bordeaux",
+              "en_appellation": "Margaux",
+              "cs_appellation": "Margaux",
+              "wines": [
+                { "vintage": "2017", "name": "Château Margaux", "price": 19500 }
+              ]
+            },
+            {
+              "en_region": "Bordeaux",
+              "cs_region": "Bordeaux",
+              "en_appellation": "Saint-Émilion",
+              "cs_appellation": "Saint-Émilion",
+              "wines": [
+                { "vintage": "2018", "name": "Château La Gaffelière", "price": 3900 },
+                { "vintage": "2014", "name": "Château Figeac", "price": 7900 }
+              ]
+            },
+            {
+              "en_region": "Bourgogne",
+              "cs_region": "Bourgogne",
+              "en_appellation": "Côte d’Or – Bourgogne, Hautes-Côtes de Beaune, Hautes-Côtes de Nuits",
+              "cs_appellation": "Côte d’Or – Bourgogne, Hautes-Côtes de Beaune, Hautes-Côtes de Nuits",
+              "wines": [
+                { "vintage": "2022", "name": "Paul Pillot Bourgogne", "price": 2100 },
+                { "vintage": "2023", "name": "Ghislaine Barthod Bourgogne", "price": 2500 },
+                { "vintage": "2022", "name": "Fourrier Bourgogne", "price": 2750 }
+              ]
+            },
+            {
+              "en_region": "Bourgogne",
+              "cs_region": "Bourgogne",
+              "en_appellation": "Côte d’Or – Villages",
+              "cs_appellation": "Côte d’Or – Villages",
+              "wines": [
+                { "vintage": "2019", "name": "Bruno Clair Marsannay Les Grasses Têtes", "price": 2350 },
+                { "vintage": "2016", "name": "Jean Grivot Nuits-Saint-Georges Les Lavières", "price": 2900 },
+                { "vintage": "2018", "name": "Duroché Gevrey-Chambertin", "price": 3200 },
+                { "vintage": "2016", "name": "Philippe Chéron (Couvent) Chambolle-Musigny Les Quarante Ouvrées", "price": 3250 },
+                { "vintage": "2019", "name": "Gros Frère & Sœur Vosne-Romanée", "price": 3300 },
+                { "vintage": "2024", "name": "Fourrier Morey-Saint-Denis Clos Solon", "price": 3990 },
+                { "vintage": "2021", "name": "Jean Grivot Vosne-Romanée", "price": 4250 },
+                { "vintage": "2024", "name": "Fourrier Gevrey-Chambertin", "price": 4250 },
+                { "vintage": "2023", "name": "Ghislaine Barthod Chambolle-Musigny", "price": 4900 },
+                { "vintage": "2021", "name": "Marc Roy Gevrey-Chambertin Vieilles Vignes", "price": 6500 },
+                { "vintage": "2021", "name": "Arnoux-Lachaux Vosne-Romanée", "price": 12500 },
+                { "vintage": "2022", "name": "Comte Liger-Belair Vosne-Romanée Clos du Château", "price": 25000 }
+              ]
+            },
+            {
+              "en_region": "Bourgogne",
+              "cs_region": "Bourgogne",
+              "en_appellation": "Côte d’Or – 1er Cru",
+              "cs_appellation": "Côte d’Or – 1er Cru",
+              "wines": [
+                { "vintage": "2020", "name": "Bruno Clair Savigny-lès-Beaune 1er Cru Les Jarrons", "price": 2650 },
+                { "vintage": "2019", "name": "Georges Lignier Morey-Saint-Denis 1er Cru Clos des Ormes", "price": 2800 },
+                { "vintage": "2016", "name": "Philippe Chéron (Couvent) Gevrey-Chambertin 1er Cru Champonnet", "price": 3700 },
+                { "vintage": "2016", "name": "J.-J. Confuron Nuits-Saint-Georges 1er Cru Les Chabœufs", "price": 4500 },
+                { "vintage": "2014", "name": "Jean Chauvenet Nuits-Saint-Georges 1er Cru Les Vaucrains", "price": 4500 },
+                { "vintage": "2015", "name": "Harmand-Geoffroy Gevrey-Chambertin 1er Cru La Bossière", "price": 4500 },
+                { "vintage": "2016", "name": "Harmand-Geoffroy Gevrey-Chambertin 1er Cru Lavaux Saint-Jacques", "price": 5200 },
+                { "vintage": "2019", "name": "J.-J. Confuron Chambolle-Musigny 1er Cru", "price": 5500 },
+                { "vintage": "2018", "name": "Bruno Clair Gevrey-Chambertin 1er Cru Clos du Fonteny Monopole", "price": 5950 },
+                { "vintage": "2020", "name": "Hospices de Beaune Lucien Le Moine Volnay 1er Cru Santenots", "price": 5950 },
+                { "vintage": "2020", "name": "Gros Frère & Sœur Vosne-Romanée 1er Cru Les Chaumes", "price": 7500 },
+                { "vintage": "2022", "name": "Jean Grivot Nuits-Saint-Georges 1er Cru Aux Boudots", "price": 8500 },
+                { "vintage": "2020", "name": "Robert Groffier Chambolle-Musigny 1er Cru Les Sentiers", "price": 8900 },
+                { "vintage": "2024", "name": "Fourrier Gevrey-Chambertin 1er Cru Cherbaudes", "price": 8900 },
+                { "vintage": "2020", "name": "Hospices de Beaune Lucien Le Moine Volnay 1er Cru Santenots 1.5 l", "price": 9950 },
+                { "vintage": "2016", "name": "Jean Grivot Vosne-Romanée 1er Cru Les Suchots", "price": 12900 }
+              ]
+            },
+            {
+              "en_region": "Bourgogne",
+              "cs_region": "Bourgogne",
+              "en_appellation": "Côte d’Or – Grand Cru",
+              "cs_appellation": "Côte d’Or – Grand Cru",
+              "wines": [
+                { "vintage": "2015", "name": "Denis Père & Fils Corton Paulands Grand Cru", "price": 3200 },
+                { "vintage": "2014", "name": "Louis Jadot Corton Pougets Grand Cru", "price": 4200 },
+                { "vintage": "2014", "name": "Château de La Tour Clos Vougeot Grand Cru", "price": 5900 },
+                { "vintage": "2016", "name": "Georges Lignier Clos Saint-Denis Grand Cru", "price": 5900 },
+                { "vintage": "2015", "name": "Christian Clerget Échézeaux En Orveaux Grand Cru", "price": 6500 },
+                { "vintage": "2014", "name": "Harmand-Geoffroy Mazis-Chambertin Grand Cru", "price": 7500 },
+                { "vintage": "2019", "name": "Gros Frère & Sœur Clos Vougeot Grand Cru", "price": 7900 },
+                { "vintage": "2009", "name": "Louis Jadot Charmes-Chambertin Grand Cru", "price": 8600 },
+                { "vintage": "2018", "name": "Drouhin-Laroze Chambertin-Clos de Bèze Grand Cru", "price": 8900 },
+                { "vintage": "2013", "name": "Château de La Tour Clos Vougeot Vieilles Vignes Grand Cru", "price": 8900 },
+                { "vintage": "2011", "name": "Dominique Laurent Bonnes-Mares Vieilles Vignes Grand Cru", "price": 11900 },
+                { "vintage": "2017", "name": "Bruno Clair Chambertin-Clos de Bèze Grand Cru", "price": 18000 },
+                { "vintage": "2020", "name": "Gros Frère & Sœur Grands-Échézeaux Grand Cru", "price": 19500 },
+                { "vintage": "2015", "name": "Drouhin-Laroze Musigny Grand Cru", "price": 25000 },
+                { "vintage": "2022", "name": "Lamarche La Grande Rue Cuvée 1959 Grand Cru Monopole", "price": 25000 },
+                { "vintage": "2021", "name": "Gros Frère & Sœur Richebourg Grand Cru", "price": 25000 }
+              ]
+            },
+            {
+              "en_region": "Bourgogne",
+              "cs_region": "Bourgogne",
+              "en_appellation": "Côte Chalonnaise, Mâconnais, Beaujolais",
+              "cs_appellation": "Côte Chalonnaise, Mâconnais, Beaujolais",
+              "wines": [
+                { "vintage": "2020", "name": "Marcel Lapierre Morgon", "price": 1490 },
+                { "vintage": "2019", "name": "Louis Boillot Moulin-à-Vent", "price": 1490 }
+              ]
+            },
+            {
+              "en_region": "Rhône",
+              "cs_region": "Rhône",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "2014", "name": "Pégau Châteauneuf-du-Pape Cuvée Réservée", "price": 2390 },
+                { "vintage": "2015", "name": "Ferraton Ermitage Le Méal", "price": 3900 },
+                { "vintage": "2017", "name": "Clos des Papes Châteauneuf-du-Pape", "price": 4250 },
+                { "vintage": "2020", "name": "Chapoutier Ermitage Les Greffieux", "price": 5700 },
+                { "vintage": "2018", "name": "Jean-Louis Chave Hermitage", "price": 16450 }
+              ]
+            }
+          ]
+        },
+        {
+          "en_name": "Italy",
+          "cs_name": "Itálie",
+          "groups": [
+            {
+              "en_region": "Piedmont",
+              "cs_region": "Piemont",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "2018", "name": "Bruno Giacosa Barbera d’Alba", "price": 1600 },
+                { "vintage": "2014", "name": "Pio Cesare Barolo", "price": 2450 },
+                { "vintage": "2017", "name": "Pio Cesare Barolo Mosconi", "price": 3990 },
+                { "vintage": "2010", "name": "Brovia Barolo Villero", "price": 4990 },
+                { "vintage": "2021", "name": "G.B. Burlotto Barolo Acclivi", "price": 6100 },
+                { "vintage": "2015", "name": "Bruno Giacosa Barbaresco Asili", "price": 7300 },
+                { "vintage": "2021", "name": "G.B. Burlotto Barolo Castelletto", "price": 7300 },
+                { "vintage": "2012", "name": "Bruno Giacosa Barolo Falletto Le Rocche Riserva Red Label", "price": 20600 }
+              ]
+            },
+            {
+              "en_region": "Tuscany",
+              "cs_region": "Toskánsko",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "2016", "name": "Castello dei Rampolla Chianti Classico", "price": 1890 },
+                { "vintage": "2018", "name": "Le Ragnaie Brunello di Montalcino", "price": 2800 },
+                { "vintage": "2013", "name": "Ciacci Piccolomini Brunello di Montalcino Pianrosso", "price": 3200 },
+                { "vintage": "2017", "name": "Fuligni Brunello di Montalcino", "price": 3390 },
+                { "vintage": "2016", "name": "Castello dei Rampolla Sammarco", "price": 3790 },
+                { "vintage": "2016", "name": "Fattoria Le Pupille Saffredi", "price": 4450 },
+                { "vintage": "2015", "name": "Fuligni Brunello di Montalcino Riserva", "price": 4990 },
+                { "vintage": "2015", "name": "Castello dei Rampolla d’Alceo", "price": 6990 },
+                { "vintage": "2016", "name": "Antinori Tenuta di Biserno Biserno", "price": 7990 },
+                { "vintage": "2019", "name": "Stella di Campalto Brunello Bacia", "price": 12900 },
+                { "vintage": "2013", "name": "Antinori Tenuta di Biserno Lodovico", "price": 19900 },
+                { "vintage": "2019", "name": "Stella di Campalto Brunello Bacia 1.5 l", "price": 28000 }
+              ]
+            },
+            {
+              "en_region": "Veneto",
+              "cs_region": "Veneto",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "2015", "name": "Quintarelli Valpolicella", "price": 7100 },
+                { "vintage": "2015", "name": "Quintarelli Amarone Classico", "price": 15900 }
+              ]
+            },
+            {
+              "en_region": "Sicily",
+              "cs_region": "Sicílie",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "2017", "name": "Terre Nere Etna Rosso Moganazzi", "price": 1890 }
+              ]
+            }
+          ]
+        },
+        {
+          "en_name": "Germany",
+          "cs_name": "Německo",
+          "groups": [
+            {
+              "en_region": "Mosel",
+              "cs_region": "Mosel",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "2014", "name": "Markus Molitor Graacher Himmelreich Pinot Noir ***", "price": 5900 }
+              ]
+            }
+          ]
+        },
+        {
+          "en_name": "Spain",
+          "cs_name": "Španělsko",
+          "groups": [
+            {
+              "en_region": "Jumilla",
+              "cs_region": "Jumilla",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "2023", "name": "Casa Castillo El Molar", "price": 1490 }
+              ]
+            },
+            {
+              "en_region": "Bierzo",
+              "cs_region": "Bierzo",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "2021", "name": "Raúl Pérez Ultreia Valtuille", "price": 2900 }
+              ]
+            },
+            {
+              "en_region": "Ribeira Sacra",
+              "cs_region": "Ribeira Sacra",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "2023", "name": "Envínate Lousas Camino Novo", "price": 3190 }
+              ]
+            },
+            {
+              "en_region": "Sierra de Gredos",
+              "cs_region": "Sierra de Gredos",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "2023", "name": "Comando G Peña La Mora 1er Cru", "price": 3900 }
+              ]
+            },
+            {
+              "en_region": "Ribera del Duero",
+              "cs_region": "Ribera del Duero",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "2019", "name": "Dominio de Pingus Flor de Pingus", "price": 4550 },
+                { "vintage": "2020", "name": "Vega Sicilia Valbuena", "price": 7200 },
+                { "vintage": "2012", "name": "Vega Sicilia Único", "price": 16950 }
+              ]
+            },
+            {
+              "en_region": "Rioja",
+              "cs_region": "Rioja",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "2022", "name": "Contino Viña del Olivo", "price": 4550 },
+                { "vintage": "2011", "name": "Marqués de Murrieta Castillo Ygay", "price": 11900 }
+              ]
+            }
+          ]
+        },
+        {
+          "en_name": "USA",
+          "cs_name": "USA",
+          "groups": [
+            {
+              "en_region": "Napa Valley",
+              "cs_region": "Napa Valley",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "2021", "name": "The Mascot Cabernet Sauvignon", "price": 6600 }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rose",
+      "en_title": "Rosé Wines",
+      "cs_title": "Růžová vína",
+      "en_nav": "Rosé",
+      "cs_nav": "Růžová",
+      "parts": [
+        {
+          "en_name": "France",
+          "cs_name": "Francie",
+          "groups": [
+            {
+              "en_region": "Côtes de Provence",
+              "cs_region": "Côtes de Provence",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "2024", "name": "Château d’Esclans Whispering Angel", "price": 1200 },
+                { "vintage": "2019", "name": "Clos Cibonne Prestige Cru Classé", "price": 1990 },
+                { "vintage": "2019", "name": "Clos Cibonne Cuvée Spéciale des Vignettes Cru Classé", "price": 2100 },
+                { "vintage": "2019", "name": "Clos Cibonne Prestige Caroline Cru Classé", "price": 2300 }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "black-book",
+      "en_title": "Black Book",
+      "cs_title": "Black Book",
+      "en_nav": "Black Book",
+      "cs_nav": "Black Book",
+      "parts": [
+        {
+          "en_name": "Rare & Collector Wines",
+          "cs_name": "Vzácná a sběratelská vína",
+          "groups": [
+            {
+              "en_region": "Classic Champagne",
+              "cs_region": "Klasické šampaňské",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "NV", "name": "Laurent-Perrier La Cuvée", "price": 2900 },
+                { "vintage": "NV", "name": "Billecart-Salmon Brut Réserve", "price": 3300 },
+                { "vintage": "NV", "name": "Bollinger Special Cuvée", "price": 3300 },
+                { "vintage": "NV", "name": "David Léclapart L’Amateur", "price": 3400 },
+                { "vintage": "NV", "name": "Françoise Bedel Dis, Vin Secret", "price": 3400 },
+                { "vintage": "NV", "name": "Jérôme Blin Le Champ d’Épinette", "price": 3400 },
+                { "vintage": "NV", "name": "Henri Giraud Hommage", "price": 3500 },
+                { "vintage": "NV", "name": "Marguet Yuman", "price": 3500 },
+                { "vintage": "NV", "name": "Nowack Sans Année", "price": 3500 },
+                { "vintage": "NV", "name": "Benoît Lahaye Rosé de Macération", "price": 3700 },
+                { "vintage": "NV", "name": "Mailly-Champagne Rosé", "price": 3700 },
+                { "vintage": "2013", "name": "Paul Bara Rosé", "price": 3700 },
+                { "vintage": "2015", "name": "Franck Bonville", "price": 3800 },
+                { "vintage": "NV", "name": "Billecart-Salmon Brut Sous Bois", "price": 3800 },
+                { "vintage": "NV", "name": "Tarlant Rosé", "price": 3800 },
+                { "vintage": "2015", "name": "Vilmart Cœur de Cuvée", "price": 6500 },
+                { "vintage": "2017", "name": "Leclerc Briant Abyss", "price": 6900 },
+                { "vintage": "2008", "name": "Fleury Boléro", "price": 6900 },
+                { "vintage": "2007", "name": "Marguet Sapience", "price": 7500 },
+                { "vintage": "MV", "name": "Henri Giraud Fût de Chêne Rosé", "price": 8000 }
+              ]
+            },
+            {
+              "en_region": "Blanc de Blancs",
+              "cs_region": "Blanc de Blancs",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "NV", "name": "Franck Bonville Odyssée 319 Blanc de Blancs", "price": 3300 },
+                { "vintage": "NV", "name": "Perrier-Jouët Blanc de Blancs", "price": 3350 },
+                { "vintage": "2015", "name": "Philipponnat Grand Blanc", "price": 3500 },
+                { "vintage": "NV", "name": "Agrapart Terroirs Blanc de Blancs", "price": 3900 },
+                { "vintage": "NV", "name": "Billecart-Salmon Blanc de Blancs Grand Cru", "price": 4500 },
+                { "vintage": "2017", "name": "Agrapart Vénus Blanc de Blancs", "price": 8900 }
+              ]
+            },
+            {
+              "en_region": "Blanc de Noirs",
+              "cs_region": "Blanc de Noirs",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "2004", "name": "Mailly-Champagne Les Échansons Blanc de Noirs", "price": 8500 }
+              ]
+            },
+            {
+              "en_region": "Prestige Cuvée",
+              "cs_region": "Prestige Cuvée",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "2016", "name": "Philipponnat Cuvée 1522", "price": 5900 },
+                { "vintage": "2015", "name": "Philipponnat Cuvée 1522 Rosé", "price": 6550 },
+                { "vintage": "2016", "name": "Perrier-Jouët Belle Époque", "price": 8500 },
+                { "vintage": "2015", "name": "Veuve Clicquot La Grande Dame", "price": 8500 },
+                { "vintage": "2015", "name": "Dom Pérignon Vintage", "price": 9500 },
+                { "vintage": "MV", "name": "Krug Grande Cuvée 172ème Édition", "price": 9500 },
+                { "vintage": "2011", "name": "Bollinger La Grande Année 007", "price": 11000 },
+                { "vintage": "2012", "name": "Billecart-Salmon Cuvée Elisabeth Salmon", "price": 13000 },
+                { "vintage": "2009", "name": "Dom Pérignon Rosé", "price": 16000 },
+                { "vintage": "NV", "name": "Armand de Brignac Rosé", "price": 16000 },
+                { "vintage": "2014", "name": "Henri Giraud Argonne", "price": 16000 },
+                { "vintage": "2004", "name": "Henri Giraud Argonne", "price": 16000 }
+              ]
+            },
+            {
+              "en_region": "Large Format",
+              "cs_region": "Velké formáty",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "NV", "name": "Henri Giraud Esprit 1.5 l", "price": 4900 },
+                { "vintage": "NV", "name": "Henri Giraud Blanc de Craie 1.5 l", "price": 4900 },
+                { "vintage": "NV", "name": "Egly-Ouriet Les Prémices 1.5 l", "price": 7950 },
+                { "vintage": "2014", "name": "Bollinger La Grande Année Brut 1.5 l", "price": 13450 },
+                { "vintage": "1995", "name": "Veuve Clicquot 1.5 l", "price": 18000 },
+                { "vintage": "2002", "name": "Veuve Clicquot 3 l", "price": 29000 },
+                { "vintage": "1989", "name": "Veuve Clicquot 1.5 l", "price": 30000 },
+                { "vintage": "1990", "name": "Veuve Clicquot Rosé 1.5 l", "price": 38000 },
+                { "vintage": "1989", "name": "Veuve Clicquot 3 l", "price": 99000 }
+              ]
+            },
+            {
+              "en_region": "White Wines",
+              "cs_region": "Bílá vína",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "2024", "name": "Huber Grüner Veltliner Terrassen", "price": 1100 },
+                { "vintage": "2021", "name": "Cantina Terlano Pinot Bianco", "price": 1400 },
+                { "vintage": "2022", "name": "Jean-Max Roger Sancerre", "price": 1650 },
+                { "vintage": "2022", "name": "Eppan Gewürztraminer", "price": 1650 },
+                { "vintage": "2009", "name": "Tegernseerhof Grüner Veltliner Steinriegel", "price": 2000 },
+                { "vintage": "2014", "name": "Tegernseerhof Riesling Kellerberg", "price": 2000 },
+                { "vintage": "2021", "name": "La Spinetta Timorasso", "price": 3000 },
+                { "vintage": "2014", "name": "Henri Giraud Coteaux Champenois Blanc", "price": 3500 },
+                { "vintage": "2019", "name": "Vincent Couche Chablis Vieilles Vignes", "price": 3500 },
+                { "vintage": "2023", "name": "La Chablisienne Chablis Les Clos Grand Cru", "price": 3500 },
+                { "vintage": "2013", "name": "François Villard Saint-Péray Version", "price": 3500 },
+                { "vintage": "2014", "name": "François Villard Saint-Péray Version", "price": 3500 },
+                { "vintage": "2019", "name": "Château Rieussec Blanc", "price": 3500 },
+                { "vintage": "2015", "name": "Jean-Marc Boillot Roussanne", "price": 3500 },
+                { "vintage": "2019", "name": "Vie di Romans Sauvignon Blanc", "price": 3500 },
+                { "vintage": "2023", "name": "Gaja Rossj-Bass", "price": 3900 },
+                { "vintage": "2018", "name": "Georges Vernay Condrieu L’Enfer", "price": 5500 },
+                { "vintage": "1996", "name": "Robert Ampeau Puligny-Montrachet 1er Cru Les Combettes", "price": 7500 },
+                { "vintage": "2009", "name": "Chapoutier Ermitage de l’Orée", "price": 8900 },
+                { "vintage": "2022", "name": "Vincent Dancer Chassagne-Montrachet 1er Cru Tête du Clos", "price": 10900 },
+                { "vintage": "2018", "name": "Louis Latour Corton-Charlemagne Grand Cru", "price": 13000 }
+              ]
+            },
+            {
+              "en_region": "Red Wines",
+              "cs_region": "Červená vína",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "2015", "name": "Chapelle de Potensac Médoc", "price": 1400 },
+                { "vintage": "2020", "name": "Petit Roy Savigny-lès-Beaune", "price": 2500 },
+                { "vintage": "2016", "name": "Château Cos d’Estournel Goulée", "price": 2900 },
+                { "vintage": "2017", "name": "Tenuta San Leonardo", "price": 3900 },
+                { "vintage": "2022", "name": "Vincent Dancer Pommard Les Perrières", "price": 4500 },
+                { "vintage": "2023", "name": "Boris Champy Bourgogne Hautes-Côtes de Beaune Clou 377", "price": 4500 },
+                { "vintage": "2015", "name": "Domaine des Roches Neuves Saumur-Champigny Les Mémoires", "price": 4500 },
+                { "vintage": "2021", "name": "Cantina Terlano Porphyr Lagrein Riserva", "price": 4500 },
+                { "vintage": "2014", "name": "Domaine Comte Armand Auxey-Duresses", "price": 4900 },
+                { "vintage": "2019", "name": "Bibi Graetz Testamatta", "price": 4900 },
+                { "vintage": "2016", "name": "Henri Giraud Coteaux Champenois Rouge", "price": 4900 },
+                { "vintage": "2018", "name": "Usseglio & Fils Châteauneuf-du-Pape Cuvée des Anges", "price": 4900 },
+                { "vintage": "1989", "name": "Robert Ampeau Pommard", "price": 5500 },
+                { "vintage": "2014", "name": "Castello dei Rampolla d’Alceo", "price": 5950 },
+                { "vintage": "2012", "name": "Michele Chiarlo Barolo Cerequio", "price": 5950 },
+                { "vintage": "2018", "name": "Almaviva", "price": 9000 },
+                { "vintage": "2007", "name": "Joseph Roty Gevrey-Chambertin 1er Cru Les Fontenys", "price": 11000 },
+                { "vintage": "2011", "name": "Sylvie Esmonin Gevrey-Chambertin 1er Cru Clos Saint-Jacques", "price": 15000 },
+                { "vintage": "2021", "name": "Ornellaia", "price": 16000 },
+                { "vintage": "2012", "name": "Tenuta San Guido Sassicaia", "price": 19000 },
+                { "vintage": "2012", "name": "Antinori Solaia", "price": 19000 },
+                { "vintage": "2014", "name": "Château Margaux", "price": 25000 },
+                { "vintage": "2014", "name": "Château Cheval Blanc", "price": 25000 },
+                { "vintage": "2021", "name": "Château Lafite Rothschild", "price": 29000 }
+              ]
+            },
+            {
+              "en_region": "Large Format Red Wines",
+              "cs_region": "Červená vína ve velkém formátu",
+              "en_appellation": "",
+              "cs_appellation": "",
+              "wines": [
+                { "vintage": "2019", "name": "Bodegas Aalto 1.5 l", "price": 5500 },
+                { "vintage": "2019", "name": "Tenuta di Carleone Il Guercio 1.5 l", "price": 6000 },
+                { "vintage": "2014", "name": "Bodegas Aalto PS 1.5 l", "price": 12000 }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

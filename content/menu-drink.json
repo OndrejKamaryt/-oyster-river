@@ -1,17 +1,14 @@
 {
   "wine_white": [
-    { "cs_name": "Gurdau Pinot Blanc Vinohrádky 2022", "en_name": "Gurdau Pinot Blanc Vinohrádky 2022", "cs_desc": "Morava", "en_desc": "Moravia", "price": "415" },
-    { "cs_name": "Huber Grüner Veltliner Terrassen BIO 2023", "en_name": "Huber Grüner Veltliner Terrassen BIO 2023", "cs_desc": "Traisental", "en_desc": "Traisental", "price": "250" },
-    { "cs_name": "La Chablisienne Chablis Le Finage AOC 2020", "en_name": "La Chablisienne Chablis Le Finage AOC 2020", "cs_desc": "Chablis", "en_desc": "Chablis", "price": "330" }
+    { "cs_name": "Výběr someliéra – bílá vína", "en_name": "Sommelier’s Selection White Wines", "cs_desc": "0,125 l sklenka", "en_desc": "0.125 l glass", "price": "350" }
   ],
   "wine_red": [
-    { "cs_name": "Domaine de L'Arlot Côte de Nuits-Villages 2022", "en_name": "Domaine de L'Arlot Côte de Nuits-Villages 2022", "cs_desc": "Burgundsko", "en_desc": "Burgundy", "price": "590" },
-    { "cs_name": "Château d'Esclans Rock Angel Rosé 2022", "en_name": "Château d'Esclans Rock Angel Rosé 2022", "cs_desc": "Provence", "en_desc": "Provence", "price": "349" }
+    { "cs_name": "Výběr someliéra – červená vína", "en_name": "Sommelier’s Selection Red Wines", "cs_desc": "0,15 l sklenka", "en_desc": "0.15 l glass", "price": "490" }
   ],
   "champagne": [
-    { "cs_name": "Ruinart Blanc de Blancs, N.V.", "en_name": "Ruinart Blanc de Blancs, N.V.", "cs_desc": "0,1 l sklenka", "en_desc": "0.1 l glass", "price": "650" },
-    { "cs_name": "Ruinart Rosé Brut, N.V.", "en_name": "Ruinart Rosé Brut, N.V.", "cs_desc": "0,1 l sklenka", "en_desc": "0.1 l glass", "price": "650" },
-    { "cs_name": "Ernest Remy Brut BDN, Grand Cru, N.V.", "en_name": "Ernest Remy Brut BDN, Grand Cru, N.V.", "cs_desc": "0,1 l sklenka", "en_desc": "0.1 l glass", "price": "490" }
+    { "cs_name": "Louis Roederer Collection 246, MV", "en_name": "Louis Roederer Collection 246, MV", "cs_desc": "0,1 l sklenka", "en_desc": "0.1 l glass", "price": "550" },
+    { "cs_name": "Laurent-Perrier Cuvée Rosé, NV", "en_name": "Laurent-Perrier Cuvée Rosé, NV", "cs_desc": "0,1 l sklenka", "en_desc": "0.1 l glass", "price": "650" },
+    { "cs_name": "Doyard Vendémiaire Blanc de Blancs Premier Cru, NV", "en_name": "Doyard Vendémiaire Blanc de Blancs Premier Cru, NV", "cs_desc": "0,1 l sklenka", "en_desc": "0.1 l glass", "price": "490" }
   ],
   "classics": [
     { "name": "White Negroni", "style_cs": "", "style_en": "", "ing_cs": "Gin • Suze • Dolin Blanc Vermouth de Chambéry • bílá broskev", "ing_en": "Gin • Suze • Dolin Blanc Vermouth de Chambéry • white peach", "price": "345" },

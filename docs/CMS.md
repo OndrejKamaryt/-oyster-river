@@ -52,6 +52,7 @@ localhost) a `/admin` na živém webu funguje s loginem.
 | Soubor | Účel |
 |---|---|
 | `content/menu-food.json` | data menu (zdroj pravdy) |
+| `content/wine-list.json` | vinný lístek pro `wine-list.html` a `cz/wine-list.html` (sekce → země → oblast a apelace → vína); není v CMS, upravuje se přímo v souboru |
 | `scripts/build-menu.mjs` | generuje menu HTML z JSON |
 | `admin/config.yml` | konfigurace Decapu (kolekce, pole) |
 | `admin/index.html` | načte Decap z CDN |

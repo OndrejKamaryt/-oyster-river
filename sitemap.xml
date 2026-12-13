@@ -54,7 +54,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://oysters.cz/drink"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://oysters.cz/cz/drink"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://oysters.cz/drink"/>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -62,7 +62,23 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://oysters.cz/drink"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://oysters.cz/cz/drink"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://oysters.cz/drink"/>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oysters.cz/wine-list</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oysters.cz/wine-list"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://oysters.cz/cz/wine-list"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oysters.cz/wine-list"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oysters.cz/cz/wine-list</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oysters.cz/wine-list"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://oysters.cz/cz/wine-list"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oysters.cz/wine-list"/>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
