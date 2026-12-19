@@ -202,40 +202,40 @@
   ],
   "lunch_small": [
     {
-      "cs_name": "Langoš",
-      "en_name": "Langoš",
-      "cs_desc": "uzená rybí bříška · estragon · medvědí česnek z léta",
-      "en_desc": "smoked fish bellies · tarragon · wild garlic from the summer",
+      "cs_name": "Račí salát",
+      "en_name": "Crayfish Salad",
+      "cs_desc": "tabasco • kedlubna • brioche • mayo",
+      "en_desc": "Tabasco • kohlrabi • brioche • mayonnaise",
       "price": ""
     },
     {
-      "cs_name": "Bramborová polévka na kyselo",
-      "en_name": "Sour potato soup",
-      "cs_desc": "sušený žloutek · kopr · kmínový olej",
-      "en_desc": "dried egg yolk · dill · caraway oil",
+      "cs_name": "Bílá zelňačka",
+      "en_name": "White Cabbage Soup",
+      "cs_desc": "mladé brambory • uzené žebro • bílé fazole • kopr",
+      "en_desc": "new potatoes • smoked ribs • white beans • dill",
       "price": ""
     }
   ],
   "lunch_main": [
     {
-      "cs_name": "Grilované houby",
-      "en_name": "Grilled mushrooms",
-      "cs_desc": "topinambur · bazalka · granola · kyselé cibulky",
-      "en_desc": "Jerusalem artichoke · basil · granola · pickled baby onions",
+      "cs_name": "Těstoviny ze spálené pšenice",
+      "en_name": "Burnt Wheat Pasta",
+      "cs_desc": " grilované houby • miso • granola • hnědé máslo",
+      "en_desc": "grilled mushrooms • miso • granola • brown butter",
       "price": ""
     },
     {
-      "cs_name": "Pstruh Kyjev",
-      "en_name": "Trout Kyiv",
-      "cs_desc": "mladé brambory pečené na soli · fenyklový salát · kopr",
-      "en_desc": "salt-baked new potatoes · fennel salad · dill",
+      "cs_name": "Grilovaný pstruh",
+      "en_name": "Grilled Trout",
+      "cs_desc": "máslová omáčka • květák • uzené mandle",
+      "en_desc": "butter sauce • cauliflower • smoked almonds",
       "price": ""
     },
     {
-      "cs_name": "Grilované kachní stehno",
-      "en_name": "Grilled duck leg",
-      "cs_desc": "ragú z kapusty · kachní srdce · grilovaná brokolice · uzené mandle",
-      "en_desc": "savoy cabbage ragout · duck hearts · grilled broccoli · smoked almonds",
+      "cs_name": "Uzené žebro",
+      "en_name": "Smoked Ribs",
+      "cs_desc": "hrachová kaše • relish z kyselých okurek • karamelizovaná cibule • špeková omáčka",
+      "en_desc": "pea purée • pickle relish • caramelised onion • bacon sauce",
       "price": ""
     }
   ],
