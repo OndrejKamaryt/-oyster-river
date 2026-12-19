@@ -241,13 +241,6 @@
   ],
   "lunch_desserts": [
     {
-      "cs_name": "Pečená jablka",
-      "en_name": "Baked apples",
-      "cs_desc": "miso karamel · vanilková zmrzlina · mandle",
-      "en_desc": "miso caramel · vanilla ice cream · almonds",
-      "price": ""
-    },
-    {
       "cs_name": "Grilovaná wafle",
       "en_name": "Grilled waffle",
       "cs_desc": "modrý sýr · bezový med · nakládaný bez",
