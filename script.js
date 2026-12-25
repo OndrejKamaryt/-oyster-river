@@ -141,6 +141,28 @@
   });
 
   /* ============================================================
+     GA4 EVENTS — runs on every page
+     Must stay ABOVE the homepage branch, which returns early.
+     The three names have to match the key events set up in the
+     client's GA4. They reach it through the Google tag inside GTM,
+     so a GTM tag for the same click would count it twice.
+     ============================================================ */
+  function trackClicks(selector, name) {
+    Array.prototype.forEach.call(document.querySelectorAll(selector), function (el) {
+      el.addEventListener('click', function () {
+        // without consent, or once it is withdrawn, nothing is even queued
+        if (!gtmLoaded || window['ga-disable-' + GA4_ID]) return;
+        gtag('event', name, { link_text: el.textContent.replace(/\s+/g, ' ').trim() });
+      });
+    });
+  }
+  // the form was opened; the booking itself is finished inside Noona's frame
+  trackClicks('[data-booking]', 'reservation_open');
+  trackClicks('a[href^="tel:"]', 'phone_click');
+  // the visitor left for the e-shop; not a purchase
+  trackClicks('[data-voucher-cta]', 'voucher_click');
+
+  /* ============================================================
      HOMEPAGE — Pleiades constellation (no intro, instant entry)
      ============================================================ */
   if (document.body.classList.contains('home')) {
