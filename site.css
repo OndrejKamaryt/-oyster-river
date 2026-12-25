@@ -879,13 +879,13 @@ body.home .lang-switch--home { position: absolute; top: 2.5rem; right: 2.5rem; z
 
 .block__body { color: var(--t-body); max-width: 68ch; font-size: 15px; line-height: 1.75; }
 .block__body p + p { margin-top: 1.1rem; }
-.block__body a {
+.block__body a:not(.btn) {
   color: var(--t-display);
   border-bottom: 1px solid var(--line-mid);
   padding-bottom: 1px;
   transition: border-color .35s;
 }
-.block__body a:hover { border-color: var(--t-display); }
+.block__body a:not(.btn):hover { border-color: var(--t-display); }
 
 /* Two-column */
 .two-col {
