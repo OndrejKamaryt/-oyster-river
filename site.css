@@ -1909,3 +1909,47 @@ body.home .home-footer a.home-footer__voucher:focus-visible {
     column-gap: 1.4rem;
   }
 }
+
+/* =========================================================
+   NOTICE — holiday strip, content/hours.json via build-menu.mjs
+   In the page only while a notice is switched on; its own script
+   reveals it between the two dates and sets .has-notice on <html>.
+   ========================================================= */
+.notice {
+  position: relative;
+  z-index: 4;
+  margin-top: var(--topbar-h);
+  padding: 0.95rem 1.5rem;
+  background: var(--c-deep-3);
+  border: solid var(--line-champagne);
+  border-width: 1px 0;
+  color: var(--c-champagne);
+  font-family: var(--f-body);
+  font-size: 13.5px;
+  line-height: 1.6;
+  letter-spacing: 0.03em;
+  text-align: center;
+  text-wrap: balance;
+}
+/* The hero leaves room for the fixed header; with the strip on, the strip does that */
+.notice:not([hidden]) + .page-hero { margin-top: calc(-1 * var(--topbar-h)); }
+/* The standing sentence about public holidays would argue with the notice */
+.has-notice .holiday-note { display: none; }
+
+/* Homepage: an item of the flex column, so the constellation makes room for it.
+   One layer below the logo and the language switch, which it runs behind. */
+body.home .notice {
+  z-index: 3;
+  flex: 0 0 auto;
+  margin-top: 0;
+  padding: 2.55rem 13rem 0;
+  background: none;
+  border: 0;
+  animation: stageIn 1.4s var(--ease) both;
+}
+@media (max-width: 768px) {
+  body.home .notice { padding: 5rem 1.5rem 0; }
+}
+@media (max-height: 620px) and (orientation: landscape) {
+  body.home .notice { padding: 0.9rem 8rem 0; font-size: 12px; }
+}

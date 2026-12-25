@@ -96,3 +96,58 @@ collections:
           - { label: 'Pivo', name: beer, widget: list, label_singular: 'pivo', summary: '{{fields.cs_name}} - {{fields.price}}', fields: *item_fields }
           - { label: 'Káva', name: coffee, widget: list, label_singular: 'káva', summary: '{{fields.cs_name}} - {{fields.price}}', fields: *item_fields }
           - { label: 'Čaj', name: tea, widget: list, label_singular: 'čaj', summary: '{{fields.cs_name}} - {{fields.price}}', fields: *item_fields }
+
+  - name: hours
+    label: 'Otevírací doba'
+    editor: { preview: false }
+    files:
+      - name: hours
+        label: 'Otevírací doba a svátky'
+        file: 'content/hours.json'
+        format: json
+        description: 'Hodiny se propíšou do patičky všech stránek, na stránky Návštěva, Rezervace a Jídlo a do dat pro Google, česky i anglicky. Hodiny v Google Mapách se mění zvlášť, ve Firemním profilu na Googlu.'
+        fields:
+          - label: 'Otevírací časy'
+            name: regular
+            widget: list
+            min: 1
+            label_singular: 'čas'
+            # dny jsou seznam, proto se vypisují po jednom - {{fields.days}} by ukázalo ["Út","St"]
+            summary: '{{fields.days.0}} {{fields.days.1}} {{fields.days.2}} {{fields.days.3}} {{fields.days.4}} {{fields.days.5}} {{fields.days.6}} · {{fields.from}} - {{fields.to}}'
+            hint: 'Jeden řádek = jeden čas pro vybrané dny. Oběd a večeře jsou dva řádky. Den, který v žádném řádku není, je na webu jako zavřený.'
+            fields:
+              - label: 'Dny'
+                name: days
+                widget: select
+                multiple: true
+                min: 1
+                options:
+                  - { label: 'Pondělí', value: 'Po' }
+                  - { label: 'Úterý', value: 'Út' }
+                  - { label: 'Středa', value: 'St' }
+                  - { label: 'Čtvrtek', value: 'Čt' }
+                  - { label: 'Pátek', value: 'Pá' }
+                  - { label: 'Sobota', value: 'So' }
+                  - { label: 'Neděle', value: 'Ne' }
+              - { label: 'Otevíráme v', name: from, widget: string, pattern: ['^([01]?[0-9]|2[0-3]):[0-5][0-9]$', 'Napište čas jako 12:00'] }
+              - { label: 'Zavíráme v (půlnoc pište 24:00)', name: to, widget: string, pattern: ['^(([01]?[0-9]|2[0-3]):[0-5][0-9]|24:00)$', 'Napište čas jako 23:00, půlnoc jako 24:00'] }
+
+          - label: 'Oznámení na webu (svátky, dovolená)'
+            name: notice
+            widget: object
+            hint: 'Pruh nahoře na všech stránkách, například „Od 24. do 28. prosince máme zavřeno.“ Vyplňte oba jazyky a obě data a zapněte ho. První den se ukáže sám a po posledním dni sám zmizí. Začátek klidně nastavte týden předem, ať o tom hosté vědí včas.'
+            fields:
+              - { label: 'Zobrazit oznámení', name: enabled, widget: boolean, default: false }
+              - { label: 'Text česky', name: cs, widget: string, required: false, pattern: ['^.{0,160}$', 'Zkraťte text na nejvýš 160 znaků, ať se vejde i na mobil'] }
+              - { label: 'Text anglicky', name: en, widget: string, required: false, pattern: ['^.{0,160}$', 'Zkraťte text na nejvýš 160 znaků, ať se vejde i na mobil'] }
+              - { label: 'Zobrazovat od', name: from, widget: datetime, required: false, default: '', format: 'YYYY-MM-DD', date_format: 'D. M. YYYY', time_format: false }
+              - { label: 'Zobrazovat do (včetně)', name: to, widget: datetime, required: false, default: '', format: 'YYYY-MM-DD', date_format: 'D. M. YYYY', time_format: false }
+
+          - label: 'Věta o státních svátcích (stránka Návštěva)'
+            name: holiday
+            widget: object
+            collapsed: true
+            hint: 'Stálá věta u otevírací doby. Dokud běží oznámení, je schovaná, aby si neodporovaly. Prázdné pole = věta na webu není.'
+            fields:
+              - { label: 'Česky', name: cs, widget: string, required: false }
+              - { label: 'Anglicky', name: en, widget: string, required: false }

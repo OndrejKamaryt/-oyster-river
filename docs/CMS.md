@@ -22,8 +22,45 @@ npx decap-server
 node scripts/build-menu.mjs
 ```
 
-Editace v `/admin` zapisuje rovnou do `content/menu-food.json`. Build pak promítne
-změnu do obou jazykových stránek.
+Editace v `/admin` zapisuje rovnou do `content/menu-food.json` (otevírací doba do
+`content/hours.json`). Build pak promítne změnu do obou jazykových stránek.
+
+---
+
+## Otevírací doba a oznámení o svátcích
+
+V administraci **Otevírací doba → Otevírací doba a svátky**, data v `content/hours.json`.
+
+- **Otevírací časy** — jeden řádek = jeden čas pro vybrané dny, oběd a večeře jsou dva
+  řádky. Dny se stejnými časy se na webu spojí, den bez řádku je zavřený. Půlnoc se píše
+  `24:00`. Zavírání po půlnoci (`18:00` až `1:00`) patří ke dni, kdy se otevřelo.
+- **Oznámení na webu** — pruh nahoře na všech stránkách, ve výchozím stavu prázdný a
+  vypnutý. Build ho vloží do stránek skrytý a prohlížeč ho podle pražského data ukáže od
+  prvního do posledního dne včetně. Na začátek ani na konec tedy není potřeba nové nasazení.
+- **Věta o státních svátcích** — stálá věta na stránce Návštěva. Dokud běží oznámení,
+  schovává ji třída `has-notice` na `<html>`.
+
+Build plní značky `<!--m:KLÍČ-->…<!--/m:KLÍČ-->`. Text mezi nimi neupravuj ručně, přepíše se.
+
+| Značka | Kde |
+|---|---|
+| `notice` | hned za `<main>`, na úvodní stránce před `#stage` |
+| `hours` | patička všech stránek (úvodní ji nemá) |
+| `hours_visit`, `open_days`, `holiday_note` | Návštěva |
+| `hours_book`, `open_days`, `open_days_plain` | Rezervace |
+| `hours_food`, `lunch_time` | Jídlo |
+
+Dvě místa značku mít nemůžou a build je hledá podle okolního textu:
+`openingHoursSpecification` v datech pro Google na úvodních stránkách (24:00 se tam píše
+jako 23:59) a popisky (`description`) stránek Rezervace. Když změníš začátek popisku, uprav
+i `metaDays` v build skriptu. Nová stránka potřebuje značky `notice` a `hours`. Když něco
+z toho chybí, build vypíše varování.
+
+Formát času a délku textu hlídá `admin/config.yml`. Překryv časů a zapnuté, ale nedoplněné
+oznámení zastaví `preSave` v `admin/index.html`, protože Decap neumí pole povinná jen někdy.
+Den, čas nebo datum, které nejdou přečíst, build zastaví a na webu zůstane poslední verze.
+
+Hodiny v Google Mapách se tímhle nemění, nastavují se ve Firemním profilu na Googlu.
 
 ---
 
@@ -52,8 +89,9 @@ localhost) a `/admin` na živém webu funguje s loginem.
 | Soubor | Účel |
 |---|---|
 | `content/menu-food.json` | data menu (zdroj pravdy) |
+| `content/hours.json` | otevírací doba, oznámení o svátcích a stálá věta o nich |
 | `content/wine-list.json` | vinný lístek pro `wine-list.html` a `cz/wine-list.html` (sekce → země → oblast a apelace → vína); není v CMS, upravuje se přímo v souboru |
-| `scripts/build-menu.mjs` | generuje menu HTML z JSON |
+| `scripts/build-menu.mjs` | generuje z JSON menu, vinný lístek a otevírací dobu |
 | `admin/config.yml` | konfigurace Decapu (kolekce, pole) |
-| `admin/index.html` | načte Decap z CDN |
+| `admin/index.html` | načte Decap z CDN, před uložením zkontroluje otevírací dobu |
 | `netlify.toml` | build command pro Netlify |

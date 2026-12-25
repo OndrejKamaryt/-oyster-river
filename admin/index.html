@@ -11,5 +11,31 @@
 <body>
   <!-- Decap CMS - načteno z CDN (statický web, žádný backend potřeba) -->
   <script src="https://unpkg.com/decap-cms@^3.6.0/dist/decap-cms.js"></script>
+  <script>
+    // Kontrola před uložením otevírací doby. Decap neumí pole, která jsou povinná jen se zapnutým
+    // oznámením, a nepozná časy, které se překrývají. Vyhozený text se ukáže jako chyba při
+    // ukládání a nic se neuloží.
+    CMS.registerEventListener({
+      name: 'preSave',
+      handler: ({ entry }) => {
+        if (entry.get('collection') !== 'hours') return;
+        const { regular = [], notice = {} } = entry.get('data').toJS();
+        const minutes = t => t.split(':').reduce((h, m) => h * 60 + Number(m), 0);
+        // zavírá se až po půlnoci (1:00) nebo v 0:00
+        const end = r => minutes(r.to) + (minutes(r.to) <= minutes(r.from) ? 24 * 60 : 0);
+        for (const day of ['Po', 'Út', 'St', 'Čt', 'Pá', 'So', 'Ne']) {
+          const rows = regular.filter(r => r.days.includes(day)).sort((a, b) => minutes(a.from) - minutes(b.from));
+          rows.forEach((r, i) => {
+            const prev = rows[i - 1];
+            if (prev && end(prev) > minutes(r.from)) throw `${day} má dva časy, které se překrývají: ${prev.from} - ${prev.to} a ${r.from} - ${r.to}.`;
+          });
+        }
+        if (!notice.enabled) return;
+        if (!notice.cs?.trim() || !notice.en?.trim()) throw 'Zapnuté oznámení potřebuje český i anglický text.';
+        if (!notice.from || !notice.to) throw 'Zapnuté oznámení potřebuje datum od i do.';
+        if (notice.to < notice.from) throw 'Oznámení končí dřív, než začíná. Zkontrolujte obě data.';
+      },
+    });
+  </script>
 </body>
 </html>

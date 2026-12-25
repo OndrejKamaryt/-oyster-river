@@ -1,0 +1,42 @@
+{
+  "regular": [
+    {
+      "days": [
+        "Út",
+        "St",
+        "Čt",
+        "Pá"
+      ],
+      "from": "12:00",
+      "to": "15:00"
+    },
+    {
+      "days": [
+        "Út",
+        "St",
+        "Čt",
+        "Pá"
+      ],
+      "from": "18:00",
+      "to": "23:00"
+    },
+    {
+      "days": [
+        "So"
+      ],
+      "from": "12:00",
+      "to": "24:00"
+    }
+  ],
+  "notice": {
+    "enabled": false,
+    "cs": "",
+    "en": "",
+    "from": "",
+    "to": ""
+  },
+  "holiday": {
+    "cs": "O českých státních svátcích obvykle otevíráme jen večer - aktuální týden najdete na našem Instagramu.",
+    "en": "During Czech public holidays we usually open in the evening only - check our Instagram for the current week."
+  }
+}

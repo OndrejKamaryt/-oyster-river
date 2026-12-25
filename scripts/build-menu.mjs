@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 /**
  * build-menu.mjs — renders menu sections from JSON data into the static HTML.
- * Source of truth: content/menu-food.json, content/menu-drink.json (edited via Decap CMS)
+ * Source of truth: content/menu-food.json, content/menu-drink.json, content/hours.json
+ * (opening hours and the holiday notice, on every page; all three edited via Decap CMS)
  * and content/wine-list.json (the full wine list; edited in the file, not in the CMS).
  * Keeps the menu in the static HTML (SEO) while data stays editable. Run: `node scripts/build-menu.mjs`
  *
@@ -10,7 +11,7 @@
  *   { marker: 'bar_dishes' }        -> content between <!--m:bar_dishes--> ... <!--/m:bar_dishes-->
  *   { marker: 'cocktails', kind: 'cocktail' } -> card layout instead of <li> list
  */
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
@@ -187,6 +188,174 @@ for (const job of WINE_JOBS) {
   html = fillMarker(html, 'wine_list', list, job.file);
   if (html !== before) { writeFileSync(join(root, job.file), html); changed++; console.log(`  updated ${job.file} (${wineCount} wines)`); }
   else console.log(`  unchanged ${job.file} (${wineCount} wines)`);
+}
+
+// --- opening hours and the holiday notice: content/hours.json -> every page ---
+// The rows (days, from, to) become a list of times per day. Days with the same times print
+// together, a day without a row prints as closed. The result fills the markers listed in
+// HOURS_MARKERS, plus two spots a marker cannot reach: the JSON-LD on the homepages and the
+// description meta tags on the booking pages. A day or a time that cannot be read stops the
+// build, so the live site keeps its last good version instead of showing wrong hours.
+const hoursData = JSON.parse(read('content/hours.json'));
+const WEEK = ['Po', 'Út', 'St', 'Čt', 'Pá', 'So', 'Ne'];
+const SCHEMA_DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+const HOURS_MARKERS = {
+  'index.html': ['notice'],
+  'book.html': ['notice', 'hours', 'hours_book', 'open_days', 'open_days_plain'],
+  'food.html': ['notice', 'hours', 'hours_food', 'lunch_time'],
+  'visit.html': ['notice', 'hours', 'hours_visit', 'open_days', 'holiday_note'],
+};
+
+const badHours = what => { throw new Error(`content/hours.json: ${what}`); };
+const readDate = d => !d || /^\d{4}-\d\d-\d\d$/.test(d) ? d ?? '' : badHours(`"${d}" is not a date`);
+const readTime = t => /^\s*(([01]?\d|2[0-3]):[0-5]\d|24:00)\s*$/.test(t) ? t.trim().padStart(5, '0') : badHours(`"${t}" is not a time`);
+
+const timesByDay = WEEK.map(() => []);
+for (const row of hoursData.regular) {
+  const from = readTime(row.from), to = readTime(row.to).replace('00:00', '24:00');
+  for (const day of row.days) (timesByDay[WEEK.indexOf(day)] ?? badHours(`unknown day "${day}"`)).push({ from, to });
+}
+for (const times of timesByDay) times.sort((a, b) => a.from.localeCompare(b.from));
+
+// starts at four or later = dinner, over by five = lunch, covers both = non-stop
+const mealOf = ({ from, to }) => from >= '16:00' ? 'dinner'
+  : from >= '10:00' && to > from && to <= '17:00' ? 'lunch'
+  : from <= '14:00' && (to >= '19:00' || to < from) ? 'nonstop' : '';
+
+// open days with the same times, in the order of the week: [{ times, days }]
+function groupDays(week) {
+  const groups = new Map();
+  week.forEach((times, day) => {
+    const key = JSON.stringify(times);
+    if (times.length) groups.set(key, { times, days: [...(groups.get(key)?.days ?? []), day] });
+  });
+  return [...groups.values()];
+}
+const openGroups = groupDays(timesByDay);
+// lunch on its own: Friday can close later and still have the same lunch as Thursday
+const lunchGroups = groupDays(timesByDay.map(times => times.filter(t => mealOf(t) === 'lunch')));
+const allDays = WEEK.map((_, day) => day);
+const openDays = allDays.filter(day => timesByDay[day].length);
+const closedDays = allDays.filter(day => !timesByDay[day].length);
+if (!openDays.length) badHours('no opening hours');
+
+// [1,2,3,4] -> [[1,4]], [0,6] -> [[0],[6]]: three or more days in a row make a range
+function dayRuns(days) {
+  const runs = [];
+  for (const day of days) {
+    if (runs.at(-1)?.at(-1) === day - 1) runs.at(-1).push(day); else runs.push([day]);
+  }
+  return runs.flatMap(r => r.length > 2 ? [[r[0], r.at(-1)]] : r.map(day => [day]));
+}
+const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+const listOf = (parts, last = ', ') => parts.length > 1 ? parts.slice(0, -1).join(', ') + last + parts.at(-1) : parts.join('');
+const dayNames = (days, words, { dash = ' - ', last = ', ', each = s => s } = {}) =>
+  cap(listOf(dayRuns(days).map(r => each(r.map(day => words[day]).join(dash))), last));
+
+const CS_FROM_TO = ['pondělí', 'úterý', 'středy', 'čtvrtka', 'pátku', 'soboty', 'neděle'];
+const CS_ON = ['v pondělí', 'v úterý', 've středu', 've čtvrtek', 'v pátek', 'v sobotu', 'v neděli'];
+const HOURS_JOBS = [
+  {
+    lang: 'en', dir: '', full: SCHEMA_DAYS, short: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'],
+    lunch: 'lunch', dinner: 'dinner', nonstop: 'non-stop', closed: 'closed', closedLine: days => `Closed ${days}`,
+    range: (a, b) => `from ${SCHEMA_DAYS[a]} to ${SCHEMA_DAYS[b]}`, single: day => `on ${SCHEMA_DAYS[day]}`, and: ' and ', daily: 'every day',
+    lunchTime: (days, time) => `${days}, ${time},`,
+    metaDays: /(content="Reserve lunch or dinner, ).*?(, in Prague)/g,
+  },
+  {
+    lang: 'cs', dir: 'cz/', full: ['pondělí', 'úterý', 'středa', 'čtvrtek', 'pátek', 'sobota', 'neděle'], short: ['po', 'út', 'st', 'čt', 'pá', 'so', 'ne'],
+    lunch: 'oběd', dinner: 'večeře', nonstop: 'nonstop', closed: 'zavřeno', closedLine: days => `${days} zavřeno`,
+    range: (a, b) => `od ${CS_FROM_TO[a]} do ${CS_FROM_TO[b]}`, single: day => CS_ON[day], and: ' a ', daily: 'každý den',
+    lunchTime: (days, time) => `${days} ${time}`,
+    metaDays: /(content="Rezervujte si oběd nebo večeři ).*?( ve Starém Městě)/g,
+  },
+];
+
+// The strip is in the page from the build, the visitor's browser only compares the dates. It runs
+// while the page is still loading, so nothing jumps, and always by Prague time.
+const today = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Prague' });
+const NOTICE_SCRIPT = "(function(n,d){if(d>=n.dataset.from&&(!n.dataset.to||d<=n.dataset.to)){n.hidden=false;document.documentElement.classList.add('has-notice')}})"
+  + "(document.currentScript.parentNode,new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Prague'}))";
+function noticeStrip(lang) {
+  const { enabled, cs, en, ...dates } = hoursData.notice ?? {};
+  const [own, other] = lang === 'en' ? [en, cs] : [cs, en];
+  const text = own?.trim() || other?.trim();
+  if (!enabled || !text) return '';
+  const from = readDate(dates.from), to = readDate(dates.to);
+  if (to && to < today) return '';
+  return `\n  <div class="notice" role="note" data-from="${from}" data-to="${to}" hidden>${esc(text)}<script>${NOTICE_SCRIPT}</script></div>\n  `;
+}
+
+const schemaHours = JSON.stringify(openGroups.flatMap(g => g.times.map(t => ({
+  '@type': 'OpeningHoursSpecification',
+  dayOfWeek: g.days.map(day => SCHEMA_DAYS[day]),
+  opens: t.from,
+  closes: t.to === '24:00' ? '23:59' : t.to,
+}))), null, 2).replace(/\n/g, '\n  ');
+
+for (const job of HOURS_JOBS) {
+  const strong = s => `<strong style="color:var(--c-white);">${s}</strong>`;
+  const span = (t, dash = ' - ') => t.from + dash + t.to;
+  const meal = t => ({ lunch: job.lunch + ' ', dinner: job.dinner + ' ' })[mealOf(t)] ?? '';
+  const nonstop = g => g.times.length === 1 && mealOf(g.times[0]) === 'nonstop' ? ` ${job.nonstop}` : '';
+  const full = days => dayNames(days, job.full);
+  const fullAnd = days => dayNames(days, job.full, { last: ' &amp; ' });
+  const label = days => dayNames(days, days.length > 1 ? job.short : job.full); // "Tue - Fri", but "Saturday"
+  const brief = days => dayNames(days, job.short, { dash: ' – ', each: cap });
+  const inText = days => days.length === 7 ? job.daily : listOf(dayRuns(days).map(r => r.length > 1 ? job.range(...r) : job.single(r[0])), job.and);
+  const plain = days => inText(days).replace(/\b(from|on) /g, '');
+  const lines = items => '\n' + items.map(s => ' '.repeat(12) + s).join('\n') + '\n' + ' '.repeat(12);
+
+  const [first, ...others] = openGroups;
+  const visitRows = [
+    ...others.map(g => `${fullAnd(g.days)} ${strong(g.times.map(t => span(t)).join(', '))}${nonstop(g)}`),
+    ...(closedDays.length ? [`${fullAnd(closedDays)} ${strong(job.closed)}`] : []),
+  ];
+  const holiday = hoursData.holiday?.[job.lang]?.trim();
+  const parts = {
+    notice: noticeStrip(job.lang),
+    hours: openGroups.map(g => g.times.length > 1
+      ? `<li>${full(g.days)}</li>${g.times.map(t => `<li>${span(t)}</li>`).join('')}`
+      : `<li>${full(g.days)} ${span(g.times[0])}</li>`).join('')
+      + (closedDays.length ? `<li>${full(closedDays)} · ${job.closed}</li>` : ''),
+    hours_visit: lines([
+      `<p class="callout__title">${label(first.days)}</p>`,
+      `<p style="margin-top:0.6rem;">${first.times.map(t => cap(meal(t)) + strong(span(t))).join('<br>')}${nonstop(first)}</p>`,
+      ...(visitRows.length ? ['<hr class="divider" style="margin:1rem 0;">'] : []),
+      ...visitRows.map((row, i) => `<p${i ? ' style="margin-top:0.4rem;"' : ''}>${row}</p>`),
+    ]),
+    hours_book: lines([
+      `<p class="callout__title">${full(openDays)}</p>`,
+      `<p>${[
+        ...openGroups.map(g => `${label(g.days)}: ${g.times.map(t => meal(t) + span(t)).join(', ')}${nonstop(g)}`),
+        ...(closedDays.length ? [job.closedLine(fullAnd(closedDays))] : []),
+      ].join('<br>')}</p>`,
+    ]),
+    hours_food: [
+      ...openGroups.map(g => `${brief(g.days)} · ${g.times.map(t => span(t, '–')).join(' / ')}`),
+      ...(closedDays.length ? [`${brief(closedDays)} · ${job.closed}`] : []),
+    ].join('<br>'),
+    lunch_time: lunchGroups.map(g => job.lunchTime(plain(g.days), g.times.map(t => span(t, '–')).join(', '))).join(job.and),
+    open_days: inText(openDays),
+    open_days_plain: plain(openDays),
+    holiday_note: holiday ? `<p class="mt-2 holiday-note">${esc(holiday)}</p>` : '',
+  };
+
+  for (const name of readdirSync(join(root, job.dir)).filter(f => f.endsWith('.html'))) {
+    const file = job.dir + name;
+    let html = read(file);
+    const before = html;
+    for (const key of HOURS_MARKERS[name] ?? ['notice', 'hours']) html = fillMarker(html, key, parts[key], file);
+    const direct = {
+      'index.html': [/("openingHoursSpecification":\s*)\[[\s\S]*?\n  \]()/g, schemaHours],
+      'book.html': [job.metaDays, plain(openDays)],
+    }[name];
+    if (direct) {
+      if (html.search(direct[0]) < 0) { console.warn(`  ! ${file}: opening hours outside the markers not found`); warnings++; }
+      html = html.replace(direct[0], (_m, open, close) => open + direct[1] + close);
+    }
+    if (html !== before) { writeFileSync(join(root, file), html); changed++; console.log(`  updated ${file} (hours)`); }
+  }
 }
 
 console.log(`Done. ${changed} file(s) changed, ${warnings} warning(s).`);
