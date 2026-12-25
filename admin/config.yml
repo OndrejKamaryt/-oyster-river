@@ -99,13 +99,14 @@ collections:
 
   - name: hours
     label: 'Otevírací doba'
+    # popis patří sem, u jednotlivého souboru ho Decap nezobrazí
+    description: 'Hodiny se propíšou do patičky všech stránek, na stránky Návštěva, Rezervace a Jídlo a do údajů pro vyhledávače, česky i anglicky.'
     editor: { preview: false }
     files:
       - name: hours
         label: 'Otevírací doba a svátky'
         file: 'content/hours.json'
         format: json
-        description: 'Hodiny se propíšou do patičky všech stránek, na stránky Návštěva, Rezervace a Jídlo a do dat pro Google, česky i anglicky. Hodiny v Google Mapách se mění zvlášť, ve Firemním profilu na Googlu.'
         fields:
           - label: 'Otevírací časy'
             name: regular
@@ -114,7 +115,7 @@ collections:
             label_singular: 'čas'
             # dny jsou seznam, proto se vypisují po jednom - {{fields.days}} by ukázalo ["Út","St"]
             summary: '{{fields.days.0}} {{fields.days.1}} {{fields.days.2}} {{fields.days.3}} {{fields.days.4}} {{fields.days.5}} {{fields.days.6}} · {{fields.from}} - {{fields.to}}'
-            hint: 'Jeden řádek = jeden čas pro vybrané dny. Oběd a večeře jsou dva řádky. Den, který v žádném řádku není, je na webu jako zavřený.'
+            hint: 'Jeden řádek = jeden čas pro vybrané dny. Oběd a večeře jsou dva řádky. Den, který v žádném řádku není, je na webu jako zavřený. Hodiny v Google Mapách se mění zvlášť, ve Firemním profilu na Googlu.'
             fields:
               - label: 'Dny'
                 name: days
